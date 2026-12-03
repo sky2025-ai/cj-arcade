@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>청자골 아학편 게임 아케이드</title>
+<link rel="icon" href="assets/common/logo.png" type="image/png">
+<link rel="stylesheet" href="css/common.css">
+<style>
+/* 메인 페이지 전용: 기존 common.css 유지 */
+.site-header{background:#fffdf8}.brand img{width:64px;height:64px;object-fit:contain}.brand small{font-size:.67rem}.nav a:hover{background:#e3eee6}.hero{padding:0;display:grid;grid-template-columns: .92fr 1.08fr;min-height:360px;background:#23463d;gap:0}.hero::after{z-index:1;inset:10px;pointer-events:none}.hero-copy{padding:clamp(28px,4vw,56px);align-self:center;position:relative;z-index:2}.hero h1{font-size:clamp(2rem,3.6vw,3.2rem);word-break:keep-all;max-width:none}.hero-art{position:static;width:100%;height:100%;max-height:none;object-fit:cover;opacity:1;z-index:auto}.hero-copy p{margin-bottom:22px}.hero .eyebrow{display:block;margin-bottom:14px}.section-heading h2{margin:0}.section-heading{margin-bottom:12px}.game-card-body{grid-template-rows:auto auto 1fr auto}.game-cover img{object-fit:contain}.game-card h3{word-break:keep-all}.game-card-body p{font-size:.95rem;color:var(--muted)}.game-card .btn:disabled{border:1px solid var(--game-accent);background:var(--game-tint);color:var(--game-accent)}.game-card[data-game="G01"] .btn:disabled{color:#23463d}.status-line{font-size:.8rem;color:var(--muted)}.records-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.record-item{border:1px solid var(--border);border-radius:12px;padding:12px;background:#fffdf8}.record-item strong{display:block;color:var(--primary)}.record-item small{color:var(--muted)}.settings-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.settings-row label{display:flex;align-items:center;gap:8px}.settings-row input[type=checkbox]{min-height:auto;width:20px;height:20px;accent-color:var(--primary)}.site-footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}.section-kicker{color:#866633;font-weight:800;font-size:.75rem;letter-spacing:.12em}.skip-link{position:absolute;left:12px;top:-80px;z-index:5;background:white;padding:10px}.skip-link:focus{top:12px}.hero .btn{position:relative;z-index:2}.game-card .btn{align-self:end}.stats-grid .stat{border-top:3px solid var(--secondary)}.hero-art{min-width:0}.nav a{white-space:nowrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero-art{height:auto;aspect-ratio:16/9;object-fit:contain;grid-row:1}.hero-copy{padding:26px}.records-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero::after{inset:7px}}
+@media(max-width:520px){.brand img{width:52px;height:52px}.nav{gap:0}.nav a{padding:8px 9px;font-size:.88rem}.records-grid{grid-template-columns:1fr}.hero h1{font-size:2rem}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#games">게임 목록 바로가기</a>
+<header class="site-header" id="home"><div class="container">
+<a class="brand" href="#home"><img src="assets/common/logo.png" alt="" width="64" height="64"><span>청자골 아학편<small>CHEONGJAGOL AHAK ARCADE</small></span></a>
+<nav class="nav" aria-label="주 메뉴"><a href="#home" aria-current="page">홈</a><a href="#games">게임</a><a href="#records">나의 성취</a><a href="#settings">설정</a><a href="#zep">ZEP 학습관</a></nav>
+</div></header>
+<main class="container stack">
+<section class="hero" aria-labelledby="hero-title"><div class="hero-copy"><span class="eyebrow">K-HERITAGE ARCADE</span><h1 id="hero-title">청자골 아학편<br>게임 아케이드</h1><p>다산의 지혜를 플레이하다.<br>한자와 강진의 문화를 여섯 가지 게임으로 만나 보세요.</p><a class="btn btn-accent" href="#games">게임 둘러보기 →</a></div><img class="hero-art" src="assets/common/main_banner.webp" alt="강진의 산과 물, 전통 한옥과 고려청자가 어우러진 풍경" width="1920" height="1080"></section>
+<section class="stats-grid" aria-label="학습 콘텐츠 구성"><div class="stat"><span class="stat-label">학습 단원</span><strong class="stat-value">41개</strong></div><div class="stat"><span class="stat-label">한자 학습 항목</span><strong class="stat-value">164자</strong></div><div class="stat"><span class="stat-label">교육용 게임</span><strong class="stat-value">6종</strong></div></section>
+<section id="games" aria-labelledby="games-title"><span class="section-kicker">GAME COLLECTION</span><div class="section-heading"><h2 id="games-title">오늘의 도전</h2><span class="muted" id="game-count">게임 6종 · 개발 준비 중</span></div><div class="game-grid">
+<article class="game-card" data-game="G01"><div class="game-cover"><img src="assets/thumbnails/game_g01.webp" alt="청자 공방에서 도자기를 장식하는 아이" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G01 · 제작 시뮬레이션</span><h3>청자골 최고의 도공</h3><p>水火土石의 지혜로 나만의 고려청자를 만들어 보세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g01-pottery/index.html" disabled>개발 예정</button></div></article>
+<article class="game-card" data-game="G02"><div class="game-cover"><img src="assets/thumbnails/game_g02.webp" alt="네온빛 한자 블록" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G02 · 낙하형 퍼즐</span><h3>아학편 한자 블록</h3><p>같은 주제의 한자 네 글자를 연결해 보세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g02-blocks/index.html" disabled>개발 예정</button></div></article>
+<article class="game-card" data-game="G03"><div class="game-cover"><img src="assets/thumbnails/game_g03.webp" alt="전통 찻집에서 차를 따르는 다산쌤" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G03 · 상점 운영</span><h3>다산쌤의 약초 찻집</h3><p>한자 주문서를 읽고 손님에게 알맞은 차와 장식을 준비하세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g03-tea-shop/index.html" disabled>개발 예정</button></div></article>
+<article class="game-card" data-game="G04"><div class="game-cover"><img src="assets/thumbnails/game_g04.webp" alt="달빛 아래 단서를 조사하는 암행어사" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G04 · 추리 어드벤처</span><h3>다산 암행어사 사건수첩</h3><p>증거를 모아 마을의 사건을 공정하게 해결하세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g04-detective/index.html" disabled>개발 예정</button></div></article>
+<article class="game-card" data-game="G05"><div class="game-cover"><img src="assets/thumbnails/game_g05.webp" alt="자연 속 발판을 뛰어넘는 아학이" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G05 · 아케이드</span><h3>아학이의 한자 점프</h3><p>올바른 한자 발판을 선택해 목적지까지 도착하세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g05-jump/index.html" disabled>개발 예정</button></div></article>
+<article class="game-card" data-game="G06"><div class="game-cover"><img src="assets/thumbnails/game_g06.webp" alt="라벤더색 기억력 카드와 두 아이" width="640" height="480" loading="lazy"></div><div class="game-card-body"><span class="game-tag">G06 · 카드 매칭</span><h3>아학편 기억력 대결</h3><p>한자와 훈음의 짝을 찾으며 기억력을 키워 보세요.</p><button type="button" class="btn btn-game btn-block" data-path="games/g06-memory/index.html" disabled>개발 예정</button></div></article>
+</div></section>
+<section class="panel stack" id="records" aria-labelledby="records-title"><div><span class="section-kicker">MY ACHIEVEMENTS</span><h2 id="records-title">나의 성취</h2><p class="muted">이 브라우저에 저장된 게임 기록입니다.</p></div><div class="stats-grid"><div class="stat"><span class="stat-label">완료 게임</span><strong class="stat-value" id="completed">0 / 6</strong></div><div class="stat"><span class="stat-label">획득 배지</span><strong class="stat-value" id="badges">0 / 6</strong></div><div class="stat"><span class="stat-label">최고 점수 합계</span><strong class="stat-value" id="total-score">0</strong></div></div><div class="records-grid" id="record-list"></div><p class="status-line" id="storage-status" role="status"></p></section>
+<section class="panel stack" id="settings" aria-labelledby="settings-title"><h2 id="settings-title">학습 설정</h2><div class="settings-row"><label class="field" for="level">학습 난이도</label><select id="level"><option value="beginner">저학년 (1~3학년)</option><option value="advanced">고학년 (4~6학년)</option></select></div><div class="settings-row"><label><input type="checkbox" id="sound" checked> 게임 효과음 사용</label><button class="btn btn-outline" type="button" id="reset">학습 기록 초기화</button></div><p class="status-line" id="settings-status" role="status">설정은 이후 개발할 게임에서 공통으로 사용합니다.</p></section>
+<section class="panel" id="zep"><span class="section-kicker">LEARN & EXPLORE</span><h2>ZEP 청자골 아학편 스튜디오</h2><p>학습관에서 한자와 다산의 이야기를 탐색하고, 아케이드에서 배운 내용을 활용해 보세요.</p><a id="zep-link" class="btn btn-primary" href="#zep" hidden>학습관으로 이동</a><span id="zep-pending" class="muted">학습관 연결 준비 중</span></section>
+</main>
+<footer class="site-footer"><div class="container"><span>청자골 아학편 게임 아케이드 · K-Heritage Arcade</span><a href="#home">맨 위로 ↑</a></div></footer>
+<script>
+'use strict';
+// 게임 개발 완료 후 해당 ID의 false를 true로 변경합니다.
+const GAME_READY = {G01:false,G02:false,G03:true,G04:false,G05:false,G06:true};
+const ZEP_URL = 'https://zep.us/play/RdYzqZ'; // 실제 ZEP 학습관 https 주소를 입력합니다.
+const STORAGE_KEY = 'cheongjagol_arcade_v1';
+const cards = [...document.querySelectorAll('.game-card')];
+const defaults = () => ({version:1,settings:{level:'beginner',sound:true},games:{}});
+let state = defaults();
+function loadState(){try{const raw=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(raw && typeof raw==='object' && !Array.isArray(raw)){state={...defaults(),...raw,settings:{...defaults().settings,...raw.settings},games:raw.games && typeof raw.games==='object'&&!Array.isArray(raw.games)?raw.games:{}};}}catch(e){document.querySelector('#storage-status').textContent='저장 기록을 읽을 수 없어 기본 상태로 표시합니다.';}}
+function saveState(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(state));return true;}catch(e){return false;}}
+const scoreOf = g => {const n=Number(g?.bestScore);return Number.isFinite(n)?Math.max(0,Math.min(1000,Math.round(n))):0;};
+function renderRecords(){let total=0,completed=0,badges=0;const list=document.querySelector('#record-list');list.replaceChildren();for(const card of cards){const g=state.games[card.dataset.game]||{};const score=scoreOf(g);total+=score;completed+=g.completed===true?1:0;badges+=(g.badge===true||score>=900)?1:0;const item=document.createElement('div');item.className='record-item';const title=document.createElement('strong');title.textContent=card.querySelector('h3').textContent;const detail=document.createElement('small');detail.textContent=`최고 ${score.toLocaleString('ko-KR')}점 · ${g.completed===true?'완료':'미완료'}`;item.append(title,detail);list.append(item);}document.querySelector('#completed').textContent=`${completed} / 6`;document.querySelector('#badges').textContent=`${badges} / 6`;document.querySelector('#total-score').textContent=total.toLocaleString('ko-KR');}
+loadState();renderRecords();
+const level=document.querySelector('#level'),sound=document.querySelector('#sound'),status=document.querySelector('#settings-status');level.value=state.settings.level==='advanced'?'advanced':'beginner';sound.checked=state.settings.sound!==false;
+function updateSettings(){state.settings={...state.settings,level:level.value,sound:sound.checked};status.textContent=saveState()?'학습 설정을 저장했습니다.':'브라우저 저장소를 사용할 수 없습니다.';}
+level.addEventListener('change',updateSettings);sound.addEventListener('change',updateSettings);
+document.querySelector('#reset').addEventListener('click',()=>{if(!confirm('이 브라우저의 게임 점수와 배지를 초기화할까요? 학습 설정은 유지됩니다.'))return;state.games={};const ok=saveState();renderRecords();status.textContent=ok?'학습 기록을 초기화했습니다.':'화면 기록을 초기화했으나 저장하지 못했습니다.';});
+let readyCount=0;for(const card of cards){if(!GAME_READY[card.dataset.game])continue;const btn=card.querySelector('button');btn.disabled=false;btn.textContent='게임 시작';btn.addEventListener('click',()=>location.assign(btn.dataset.path));readyCount++;}document.querySelector('#game-count').textContent=`게임 6종 · 플레이 가능 ${readyCount}종`;
+if(/^https:\/\//i.test(ZEP_URL)){const link=document.querySelector('#zep-link');link.href=ZEP_URL;link.target='_blank';link.rel='noopener noreferrer';link.hidden=false;document.querySelector('#zep-pending').hidden=true;}
+window.addEventListener('pageshow',()=>{loadState();renderRecords();level.value=state.settings.level==='advanced'?'advanced':'beginner';sound.checked=state.settings.sound!==false;});
+</script>
+</body>
+</html>

@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G03",
+  "manifestPath": "asset-manifest.json",
+  "scorePolicy": {
+    "maxScore": 1000,
+    "attemptScores": [
+      100,
+      70,
+      30
+    ],
+    "thirdAndLater": 30,
+    "awardOn": "all_tasks_correct",
+    "attemptIncrement": "incorrect_submission",
+    "maxAttempts": null,
+    "scoreOncePerMission": true,
+    "replayScorePolicy": "no_change",
+    "stars": [
+      {
+        "min": 900,
+        "stars": 3
+      },
+      {
+        "min": 700,
+        "stars": 2
+      },
+      {
+        "min": 500,
+        "stars": 1
+      },
+      {
+        "min": 0,
+        "stars": 0
+      }
+    ],
+    "commonModule": "js/scoring.js",
+    "attemptFunction": "attemptScore(\"G03\", attempt)",
+    "resultFunction": "recordResult(\"G03\", score, {completed, sessionId})"
+  },
+  "currency": {
+    "name": "엽전",
+    "assetId": "item_coin",
+    "initial": 0,
+    "classificationReward": 50,
+    "brewRewardRule": "recipe.saleCoinsByLevel[currentTeapotLevel]; once per mission, replaces successCoins",
+    "mixedMissionReward": "one brew reward only",
+    "awardOn": "mission_complete",
+    "practice": {
+      "unlockCompleted": 10,
+      "recipeSaleCoins": 100,
+      "score": 0,
+      "awardOncePerCompletedPractice": true,
+      "allowedRecipeIds": [
+        "chrysanthemum",
+        "honey",
+        "green",
+        "jujube",
+        "omija",
+        "ginseng"
+      ],
+      "repeatable": true,
+      "note": "연습 모드 거래 ID마다 한 번만 지급; 완료한 학습 미션 점수와 횟수는 변경하지 않음."
+    },
+    "noPenaltyOnRetry": true
+  },
+  "rewards": [
+    {
+      "id": "tea_master",
+      "assetId": "badge_tea_master",
+      "minScore": 900,
+      "requiredCompleted": 10
+    },
+    {
+      "id": "treasure_teapot",
+      "assetId": "treasure_teapot",
+      "requiredCompleted": 10
+    }
+  ],
+  "missions": [
+    {
+      "id": "M01",
+      "order": 1,
+      "title": "약초 선반 정리",
+      "customerId": "scholar",
+      "unlockCompleted": 0,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "藥",
+              "answerItemId": "medicinal_herb"
+            },
+            {
+              "prompt": "草",
+              "answerItemId": "grass"
+            },
+            {
+              "prompt": "花",
+              "answerItemId": "flower"
+            },
+            {
+              "prompt": "木",
+              "answerItemId": "tree"
+            }
+          ],
+          "optionItemIds": [
+            "medicinal_herb",
+            "grass",
+            "flower",
+            "tree"
+          ],
+          "shuffle": true
+        }
+      ],
+      "hint": "藥은 약, 草는 풀, 花는 꽃, 木은 나무예요.",
+      "maxScore": 100,
+      "successCoins": 50,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "약초 선반에 있는 네 가지 한자를 그림과 연결해 보게.",
+      "rewardType": "classification",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M02",
+      "order": 2,
+      "title": "사군자와 국화차",
+      "customerId": "lady",
+      "unlockCompleted": 1,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "梅",
+              "answerItemId": "plum_blossom"
+            },
+            {
+              "prompt": "蘭",
+              "answerItemId": "orchid"
+            },
+            {
+              "prompt": "菊",
+              "answerItemId": "chrysanthemum"
+            },
+            {
+              "prompt": "竹",
+              "answerItemId": "bamboo"
+            }
+          ],
+          "optionItemIds": [
+            "plum_blossom",
+            "orchid",
+            "chrysanthemum",
+            "bamboo"
+          ],
+          "shuffle": true
+        },
+        {
+          "type": "brew",
+          "recipeId": "chrysanthemum",
+          "optionItemIds": [
+            "water",
+            "chrysanthemum",
+            "orchid",
+            "soil"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "chrysanthemum"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "菊은 국화예요. 차에는 식용 국화만 사용해요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "사군자 그림을 정리하고 국화차 한 잔 부탁해요.",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M03",
+      "order": 3,
+      "title": "자연 재료와 녹차",
+      "customerId": "scholar",
+      "unlockCompleted": 2,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "水",
+              "answerItemId": "water"
+            },
+            {
+              "prompt": "火",
+              "answerItemId": "fire"
+            },
+            {
+              "prompt": "土",
+              "answerItemId": "soil"
+            },
+            {
+              "prompt": "石",
+              "answerItemId": "stone"
+            }
+          ],
+          "optionItemIds": [
+            "water",
+            "fire",
+            "soil",
+            "stone"
+          ],
+          "shuffle": true
+        },
+        {
+          "type": "brew",
+          "recipeId": "green",
+          "optionItemIds": [
+            "water",
+            "tea_leaf",
+            "grass",
+            "stone"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "tea_leaf"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "水는 물, 火는 가열이에요. 흙과 돌은 차에 넣지 않아요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "자연 재료를 구분한 뒤 녹차를 만들어 주시오.",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M04",
+      "order": 4,
+      "title": "식재료와 꿀차",
+      "customerId": "child",
+      "unlockCompleted": 3,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "醬",
+              "answerItemId": "soy_paste"
+            },
+            {
+              "prompt": "油",
+              "answerItemId": "oil"
+            },
+            {
+              "prompt": "鹽",
+              "answerItemId": "salt"
+            },
+            {
+              "prompt": "蜜",
+              "answerItemId": "honey"
+            }
+          ],
+          "optionItemIds": [
+            "soy_paste",
+            "oil",
+            "salt",
+            "honey"
+          ],
+          "shuffle": true
+        },
+        {
+          "type": "brew",
+          "recipeId": "honey",
+          "optionItemIds": [
+            "water",
+            "honey",
+            "salt",
+            "oil"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "honey"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "蜜은 꿀이에요. 장, 기름, 소금은 이번 차에 넣지 않아요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "식재료 이름을 맞히고 달콤한 꿀차를 만들어 주세요!",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M05",
+      "order": 5,
+      "title": "보부상의 대추차",
+      "customerId": "merchant",
+      "unlockCompleted": 4,
+      "tasks": [
+        {
+          "type": "brew",
+          "recipeId": "jujube",
+          "optionItemIds": [
+            "water",
+            "jujube",
+            "omija",
+            "ginseng"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "jujube"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "크고 길쭉한 붉은 열매는 대추예요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "달큰한 대추차 한 잔 부탁하오!",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M06",
+      "order": 6,
+      "title": "손님의 마음 읽기",
+      "customerId": "child",
+      "unlockCompleted": 5,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "喜",
+              "answerItemId": "joy"
+            },
+            {
+              "prompt": "怒",
+              "answerItemId": "anger"
+            },
+            {
+              "prompt": "哀",
+              "answerItemId": "sadness"
+            },
+            {
+              "prompt": "樂",
+              "answerItemId": "delight"
+            }
+          ],
+          "optionItemIds": [
+            "joy",
+            "anger",
+            "sadness",
+            "delight"
+          ],
+          "shuffle": true
+        }
+      ],
+      "hint": "喜는 기쁨, 樂은 즐거움이에요. 이 미션에서는 미소와 활짝 웃는 그림을 연결해요. 실제 감정은 겹칠 수 있어요.",
+      "maxScore": 100,
+      "successCoins": 50,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "아학이의 네 가지 표정에 맞는 한자를 찾아 주세요.",
+      "rewardType": "classification",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M07",
+      "order": 7,
+      "title": "백련사 스님의 오미자차",
+      "customerId": "monk",
+      "unlockCompleted": 6,
+      "tasks": [
+        {
+          "type": "brew",
+          "recipeId": "omija",
+          "optionItemIds": [
+            "water",
+            "omija",
+            "jujube",
+            "tea_leaf"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "omija"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "작고 둥근 붉은 열매가 송이로 모인 재료를 찾아요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "맑은 오미자차 한 잔 부탁드립니다.",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M08",
+      "order": 8,
+      "title": "어르신의 인삼차",
+      "customerId": "elder",
+      "unlockCompleted": 7,
+      "tasks": [
+        {
+          "type": "brew",
+          "recipeId": "ginseng",
+          "optionItemIds": [
+            "water",
+            "ginseng",
+            "medicinal_herb",
+            "tree"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "ginseng"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "여러 갈래로 뻗은 인삼 뿌리 그림을 찾아요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "따뜻한 인삼차 한 잔 부탁하네.",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M09",
+      "order": 9,
+      "title": "보물과 엽전 분류",
+      "customerId": "lady",
+      "unlockCompleted": 8,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "珠",
+              "answerItemId": "pearl"
+            },
+            {
+              "prompt": "玉",
+              "answerItemId": "jade"
+            },
+            {
+              "prompt": "寶",
+              "answerItemId": "treasure"
+            },
+            {
+              "prompt": "錢",
+              "answerItemId": "coin"
+            }
+          ],
+          "optionItemIds": [
+            "pearl",
+            "jade",
+            "treasure",
+            "coin"
+          ],
+          "shuffle": true
+        }
+      ],
+      "hint": "珠는 구슬, 玉은 옥, 寶는 보배, 錢은 돈이에요.",
+      "maxScore": 100,
+      "successCoins": 50,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "구슬과 옥, 보배와 돈을 구분해 주세요.",
+      "rewardType": "classification",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    },
+    {
+      "id": "M10",
+      "order": 10,
+      "title": "차 명인의 마지막 주문",
+      "customerId": "scholar",
+      "unlockCompleted": 9,
+      "tasks": [
+        {
+          "type": "match_hanja",
+          "pairs": [
+            {
+              "prompt": "水",
+              "answerItemId": "water"
+            },
+            {
+              "prompt": "火",
+              "answerItemId": "fire"
+            },
+            {
+              "prompt": "蜜",
+              "answerItemId": "honey"
+            },
+            {
+              "prompt": "錢",
+              "answerItemId": "coin"
+            }
+          ],
+          "optionItemIds": [
+            "water",
+            "fire",
+            "honey",
+            "coin"
+          ],
+          "shuffle": true
+        },
+        {
+          "type": "brew",
+          "recipeId": "green",
+          "optionItemIds": [
+            "water",
+            "tea_leaf",
+            "soil",
+            "grass"
+          ],
+          "requiredIngredientIds": [
+            "water",
+            "tea_leaf"
+          ],
+          "checkStepOrder": true
+        }
+      ],
+      "hint": "물과 가열을 구분하고 차나무 잎을 골라요.",
+      "maxScore": 100,
+      "successCoins": null,
+      "feedback": {
+        "success": "정답이에요! 한자의 뜻을 잘 찾았어요.",
+        "retry": "한자의 뜻과 그림을 다시 살펴보세요."
+      },
+      "orderDialogue": "마지막 한자 문제를 풀고 녹차 한 잔을 부탁하오.",
+      "rewardType": "recipe_sale",
+      "attemptScope": "whole_mission",
+      "onWrong": "retry_current_task",
+      "completedTaskPolicy": "retain_correct_tasks"
+    }
+  ],
+  "backgroundAssetId": "tea_house_bg",
+  "persistence": {
+    "key": "cheongjagol_g03_tycoon_v1",
+    "fields": [
+      "completedMissionIds",
+      "missionScores",
+      "coins",
+      "ownedDecorationIds",
+      "rewardIds",
+      "paidTransactionIds"
+    ],
+    "note": "공통 storage.js는 최고점/배지용; G03 전용 상태는 별도 키로 구현. 거래 ID로 중복 지급 방지."
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "customer_enter",
+    "sourceSeconds": 3.0,
+    "decodedSeconds": 3.0,
+    "peakDbFS": -6.58,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "water_boiling",
+    "sourceSeconds": 25.0,
+    "decodedSeconds": 5.0,
+    "peakDbFS": -6.39,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "tea_pour",
+    "sourceSeconds": 5.0,
+    "decodedSeconds": 3.0,
+    "peakDbFS": -6.65,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "customer_happy",
+    "sourceSeconds": 4.0,
+    "decodedSeconds": 4.0,
+    "peakDbFS": -6.49,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "correct",
+    "sourceSeconds": 2.0,
+    "decodedSeconds": 2.0,
+    "peakDbFS": -6.37,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "coin",
+    "sourceSeconds": 3.0,
+    "decodedSeconds": 3.0,
+    "peakDbFS": -6.3,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "chest_open",
+    "sourceSeconds": 5.0,
+    "decodedSeconds": 5.0,
+    "peakDbFS": -3.46,
+    "sampleRate": 44100,
+    "channels": 1
+  },
+  {
+    "id": "game_clear",
+    "sourceSeconds": 3.0,
+    "decodedSeconds": 3.0,
+    "peakDbFS": -3.46,
+    "sampleRate": 44100,
+    "channels": 1
+  }
+]

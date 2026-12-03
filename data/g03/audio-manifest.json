@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G03",
+  "defaultVolume": {
+    "master": 0.9,
+    "sfx": 0.9
+  },
+  "bgm": [],
+  "sfx": [
+    {
+      "id": "customer_enter",
+      "path": "assets/g03/audio/sfx/sfx_customer_enter.mp3",
+      "duration": 3,
+      "volume": 0.75,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "water_boiling",
+      "path": "assets/g03/audio/sfx/sfx_water_boiling.mp3",
+      "duration": 5,
+      "volume": 0.6,
+      "loop": true,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "tea_pour",
+      "path": "assets/g03/audio/sfx/sfx_tea_pour.mp3",
+      "duration": 3,
+      "volume": 0.85,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "customer_happy",
+      "path": "assets/g03/audio/sfx/sfx_customer_happy.mp3",
+      "duration": 4,
+      "volume": 0.8,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "correct",
+      "path": "assets/g03/audio/sfx/sfx_correct.mp3",
+      "duration": 2,
+      "volume": 0.85,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "coin",
+      "path": "assets/g03/audio/sfx/sfx_coin.mp3",
+      "duration": 3,
+      "volume": 0.85,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "chest_open",
+      "path": "assets/g03/audio/sfx/sfx_chest_open.mp3",
+      "duration": 5,
+      "volume": 0.9,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    },
+    {
+      "id": "game_clear",
+      "path": "assets/g03/audio/sfx/sfx_game_clear.mp3",
+      "duration": 3,
+      "volume": 0.9,
+      "loop": false,
+      "cooldownMs": 120,
+      "maxInstances": 1
+    }
+  ]
+}

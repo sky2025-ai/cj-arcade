@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G03",
+  "manifestPath": "asset-manifest.json",
+  "customers": [
+    {
+      "id": "scholar",
+      "name": "선비",
+      "preferredRecipeId": "green",
+      "sprites": {
+        "idle": "customer_scholar_idle",
+        "happy": "customer_scholar_happy",
+        "retry": "customer_scholar_retry"
+      },
+      "dialogue": {
+        "order": "싱그러운 녹차 한 잔 부탁하오.",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    },
+    {
+      "id": "lady",
+      "name": "양반집 마님",
+      "preferredRecipeId": "chrysanthemum",
+      "sprites": {
+        "idle": "customer_lady_idle",
+        "happy": "customer_lady_happy",
+        "retry": "customer_lady_retry"
+      },
+      "dialogue": {
+        "order": "향긋한 국화차를 부탁해요.",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    },
+    {
+      "id": "elder",
+      "name": "마을 어르신",
+      "preferredRecipeId": "ginseng",
+      "sprites": {
+        "idle": "customer_elder_idle",
+        "happy": "customer_elder_happy",
+        "retry": "customer_elder_retry"
+      },
+      "dialogue": {
+        "order": "따뜻한 인삼차 한 잔 부탁하네.",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    },
+    {
+      "id": "merchant",
+      "name": "보부상",
+      "preferredRecipeId": "jujube",
+      "sprites": {
+        "idle": "customer_merchant_idle",
+        "happy": "customer_merchant_happy",
+        "retry": "customer_merchant_retry"
+      },
+      "dialogue": {
+        "order": "달큰한 대추차 한 잔 부탁하오!",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    },
+    {
+      "id": "child",
+      "name": "꼬마 손님",
+      "preferredRecipeId": "honey",
+      "sprites": {
+        "idle": "customer_child_idle",
+        "happy": "customer_child_happy",
+        "retry": "customer_child_retry"
+      },
+      "dialogue": {
+        "order": "달콤한 꿀차 주세요!",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    },
+    {
+      "id": "monk",
+      "name": "백련사 스님",
+      "preferredRecipeId": "omija",
+      "sprites": {
+        "idle": "customer_monk_idle",
+        "happy": "customer_monk_happy",
+        "retry": "customer_monk_retry"
+      },
+      "dialogue": {
+        "order": "맑은 오미자차 한 잔 부탁드립니다.",
+        "happy": "정성껏 준비한 차가 참 좋군요. 고마워요!",
+        "retry": "괜찮아요. 주문과 재료를 한 번 더 확인해 볼까요?"
+      }
+    }
+  ],
+  "hosts": [
+    {
+      "id": "dasan",
+      "name": "다산쌤",
+      "sprites": {
+        "idle": "dasan_idle",
+        "guide": "dasan_guide",
+        "brew": "dasan_brew",
+        "correct": "dasan_correct",
+        "encourage": "dasan_encourage",
+        "clear": "dasan_clear"
+      }
+    },
+    {
+      "id": "ahak",
+      "name": "아학이",
+      "sprites": {
+        "idle": "ahak_idle",
+        "guide": "ahak_guide",
+        "brew": "ahak_brew",
+        "correct": "ahak_correct",
+        "encourage": "ahak_encourage",
+        "clear": "ahak_clear"
+      }
+    },
+    {
+      "id": "cheongjeong",
+      "name": "청정이",
+      "sprites": {
+        "idle": "cheongjeong_idle",
+        "guide": "cheongjeong_guide",
+        "brew": "cheongjeong_brew",
+        "correct": "cheongjeong_correct",
+        "encourage": "cheongjeong_encourage",
+        "clear": "cheongjeong_clear"
+      }
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G03",
+  "manifestPath": "asset-manifest.json",
+  "emptyCupAssetId": "teacup_empty",
+  "tools": [
+    {
+      "level": 1,
+      "assetId": "teapot_01",
+      "unlockCompleted": 0,
+      "brewDurationMs": 5000
+    },
+    {
+      "level": 2,
+      "assetId": "teapot_02",
+      "unlockCompleted": 3,
+      "brewDurationMs": 4000
+    },
+    {
+      "level": 3,
+      "assetId": "teapot_03",
+      "unlockCompleted": 6,
+      "brewDurationMs": 3000
+    }
+  ],
+  "recipes": [
+    {
+      "id": "chrysanthemum",
+      "name": "국화차",
+      "assetId": "tea_chrysanthemum",
+      "ingredientIds": [
+        "water",
+        "chrysanthemum"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "heat",
+          "assetId": "item_fire"
+        },
+        {
+          "action": "add",
+          "itemId": "chrysanthemum"
+        },
+        {
+          "action": "steep"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    },
+    {
+      "id": "honey",
+      "name": "꿀차",
+      "assetId": "tea_honey",
+      "ingredientIds": [
+        "water",
+        "honey"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "heat",
+          "assetId": "item_fire"
+        },
+        {
+          "action": "cool"
+        },
+        {
+          "action": "add",
+          "itemId": "honey"
+        },
+        {
+          "action": "stir"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    },
+    {
+      "id": "green",
+      "name": "녹차",
+      "assetId": "tea_green",
+      "ingredientIds": [
+        "water",
+        "tea_leaf"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "heat",
+          "assetId": "item_fire"
+        },
+        {
+          "action": "cool"
+        },
+        {
+          "action": "add",
+          "itemId": "tea_leaf"
+        },
+        {
+          "action": "steep"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    },
+    {
+      "id": "jujube",
+      "name": "대추차",
+      "assetId": "tea_jujube",
+      "ingredientIds": [
+        "water",
+        "jujube"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "add",
+          "itemId": "jujube"
+        },
+        {
+          "action": "heat",
+          "assetId": "item_fire"
+        },
+        {
+          "action": "steep"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    },
+    {
+      "id": "omija",
+      "name": "오미자차",
+      "assetId": "tea_omija",
+      "ingredientIds": [
+        "water",
+        "omija"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "add",
+          "itemId": "omija"
+        },
+        {
+          "action": "steep"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    },
+    {
+      "id": "ginseng",
+      "name": "인삼차",
+      "assetId": "tea_ginseng",
+      "ingredientIds": [
+        "water",
+        "ginseng"
+      ],
+      "steps": [
+        {
+          "action": "add",
+          "itemId": "water"
+        },
+        {
+          "action": "add",
+          "itemId": "ginseng"
+        },
+        {
+          "action": "heat",
+          "assetId": "item_fire"
+        },
+        {
+          "action": "steep"
+        },
+        {
+          "action": "pour"
+        }
+      ],
+      "saleCoinsByLevel": {
+        "1": 50,
+        "2": 65,
+        "3": 80
+      }
+    }
+  ],
+  "note": "가상 제조 순서이며 실제 조리 지침이 아님. 제조 시간은 게임 연출 시간."
+}

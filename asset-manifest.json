@@ -1,0 +1,2668 @@
+{
+  "version": 1,
+  "gameId": "G03",
+  "basePath": "./",
+  "coordinateConvention": "alpha bounding box exclusive right/bottom; anchor in canvas pixels",
+  "assets": [
+    {
+      "id": "tea_house_bg",
+      "path": "assets/g03/backgrounds/tea_house_bg.webp",
+      "category": "backgrounds",
+      "purpose": "찻집 배경",
+      "width": 1920,
+      "height": 1080,
+      "anchor": {
+        "x": 960.0,
+        "y": 540.0
+      },
+      "maxObjectSize": null,
+      "actual": {
+        "size": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "WEBP"
+      }
+    },
+    {
+      "id": "dasan_idle",
+      "path": "assets/g03/characters/dasan_idle.png",
+      "category": "characters",
+      "purpose": "dasan 기본",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          42,
+          28,
+          470,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "dasan_guide",
+      "path": "assets/g03/characters/dasan_guide.png",
+      "category": "characters",
+      "purpose": "dasan 안내",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          57,
+          28,
+          454,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "dasan_brew",
+      "path": "assets/g03/characters/dasan_brew.png",
+      "category": "characters",
+      "purpose": "dasan 차 제조",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          41,
+          28,
+          471,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "dasan_correct",
+      "path": "assets/g03/characters/dasan_correct.png",
+      "category": "characters",
+      "purpose": "dasan 정답 축하",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          85,
+          28,
+          426,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "dasan_encourage",
+      "path": "assets/g03/characters/dasan_encourage.png",
+      "category": "characters",
+      "purpose": "dasan 재도전 격려",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          28,
+          468,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "dasan_clear",
+      "path": "assets/g03/characters/dasan_clear.png",
+      "category": "characters",
+      "purpose": "dasan 미션 완료",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          42,
+          28,
+          470,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_idle",
+      "path": "assets/g03/characters/ahak_idle.png",
+      "category": "characters",
+      "purpose": "ahak 기본",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          47,
+          28,
+          465,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_guide",
+      "path": "assets/g03/characters/ahak_guide.png",
+      "category": "characters",
+      "purpose": "ahak 안내",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          52,
+          28,
+          459,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_brew",
+      "path": "assets/g03/characters/ahak_brew.png",
+      "category": "characters",
+      "purpose": "ahak 차 제조",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          58,
+          28,
+          453,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_correct",
+      "path": "assets/g03/characters/ahak_correct.png",
+      "category": "characters",
+      "purpose": "ahak 정답 축하",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          119,
+          28,
+          393,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_encourage",
+      "path": "assets/g03/characters/ahak_encourage.png",
+      "category": "characters",
+      "purpose": "ahak 재도전 격려",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          45,
+          28,
+          467,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "ahak_clear",
+      "path": "assets/g03/characters/ahak_clear.png",
+      "category": "characters",
+      "purpose": "ahak 미션 완료",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          28,
+          468,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_idle",
+      "path": "assets/g03/characters/cheongjeong_idle.png",
+      "category": "characters",
+      "purpose": "cheongjeong 기본",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          108,
+          44,
+          403,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_guide",
+      "path": "assets/g03/characters/cheongjeong_guide.png",
+      "category": "characters",
+      "purpose": "cheongjeong 안내",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          83,
+          50,
+          429,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_brew",
+      "path": "assets/g03/characters/cheongjeong_brew.png",
+      "category": "characters",
+      "purpose": "cheongjeong 차 제조",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          96,
+          44,
+          415,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_correct",
+      "path": "assets/g03/characters/cheongjeong_correct.png",
+      "category": "characters",
+      "purpose": "cheongjeong 정답 축하",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          102,
+          44,
+          409,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_encourage",
+      "path": "assets/g03/characters/cheongjeong_encourage.png",
+      "category": "characters",
+      "purpose": "cheongjeong 재도전 격려",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          91,
+          40,
+          420,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "cheongjeong_clear",
+      "path": "assets/g03/characters/cheongjeong_clear.png",
+      "category": "characters",
+      "purpose": "cheongjeong 미션 완료",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          77,
+          40,
+          435,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_scholar_idle",
+      "path": "assets/g03/characters/customer_scholar_idle.png",
+      "category": "characters",
+      "purpose": "scholar 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          128,
+          28,
+          383,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_scholar_happy",
+      "path": "assets/g03/characters/customer_scholar_happy.png",
+      "category": "characters",
+      "purpose": "scholar 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          72,
+          48,
+          440,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_scholar_retry",
+      "path": "assets/g03/characters/customer_scholar_retry.png",
+      "category": "characters",
+      "purpose": "scholar 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          123,
+          28,
+          388,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_lady_idle",
+      "path": "assets/g03/characters/customer_lady_idle.png",
+      "category": "characters",
+      "purpose": "lady 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          123,
+          28,
+          389,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_lady_happy",
+      "path": "assets/g03/characters/customer_lady_happy.png",
+      "category": "characters",
+      "purpose": "lady 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          81,
+          39,
+          431,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_lady_retry",
+      "path": "assets/g03/characters/customer_lady_retry.png",
+      "category": "characters",
+      "purpose": "lady 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          115,
+          28,
+          396,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_elder_idle",
+      "path": "assets/g03/characters/customer_elder_idle.png",
+      "category": "characters",
+      "purpose": "elder 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          142,
+          28,
+          370,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_elder_happy",
+      "path": "assets/g03/characters/customer_elder_happy.png",
+      "category": "characters",
+      "purpose": "elder 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          70,
+          49,
+          442,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_elder_retry",
+      "path": "assets/g03/characters/customer_elder_retry.png",
+      "category": "characters",
+      "purpose": "elder 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          123,
+          28,
+          389,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_merchant_idle",
+      "path": "assets/g03/characters/customer_merchant_idle.png",
+      "category": "characters",
+      "purpose": "merchant 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          106,
+          28,
+          405,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_merchant_happy",
+      "path": "assets/g03/characters/customer_merchant_happy.png",
+      "category": "characters",
+      "purpose": "merchant 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          87,
+          28,
+          424,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_merchant_retry",
+      "path": "assets/g03/characters/customer_merchant_retry.png",
+      "category": "characters",
+      "purpose": "merchant 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          112,
+          28,
+          400,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_child_idle",
+      "path": "assets/g03/characters/customer_child_idle.png",
+      "category": "characters",
+      "purpose": "child 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          108,
+          28,
+          403,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_child_happy",
+      "path": "assets/g03/characters/customer_child_happy.png",
+      "category": "characters",
+      "purpose": "child 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          58,
+          28,
+          453,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_child_retry",
+      "path": "assets/g03/characters/customer_child_retry.png",
+      "category": "characters",
+      "purpose": "child 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          117,
+          28,
+          394,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_monk_idle",
+      "path": "assets/g03/characters/customer_monk_idle.png",
+      "category": "characters",
+      "purpose": "monk 주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          151,
+          28,
+          360,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_monk_happy",
+      "path": "assets/g03/characters/customer_monk_happy.png",
+      "category": "characters",
+      "purpose": "monk 만족",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          129,
+          34,
+          383,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "customer_monk_retry",
+      "path": "assets/g03/characters/customer_monk_retry.png",
+      "category": "characters",
+      "purpose": "monk 재주문",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          126,
+          28,
+          386,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_medicinal_herb",
+      "path": "assets/g03/ingredients/item_medicinal_herb.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "藥",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          18,
+          16,
+          238,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_grass",
+      "path": "assets/g03/ingredients/item_grass.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "草",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          16,
+          38,
+          240,
+          217
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_flower",
+      "path": "assets/g03/ingredients/item_flower.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "花",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          16,
+          18,
+          240,
+          237
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_tree",
+      "path": "assets/g03/ingredients/item_tree.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "木",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          16,
+          21,
+          240,
+          235
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_plum_blossom",
+      "path": "assets/g03/ingredients/item_plum_blossom.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "梅",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          16,
+          239,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_orchid",
+      "path": "assets/g03/ingredients/item_orchid.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "蘭",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          22,
+          16,
+          234,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_chrysanthemum",
+      "path": "assets/g03/ingredients/item_chrysanthemum.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "菊",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          16,
+          35,
+          240,
+          221
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_bamboo",
+      "path": "assets/g03/ingredients/item_bamboo.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "竹",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          20,
+          16,
+          236,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_water",
+      "path": "assets/g03/ingredients/item_water.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "水",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          36,
+          32,
+          220,
+          224
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_fire",
+      "path": "assets/g03/ingredients/item_fire.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "火",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          24,
+          28,
+          231,
+          228
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_soil",
+      "path": "assets/g03/ingredients/item_soil.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "土",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          48,
+          58,
+          208,
+          197
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_stone",
+      "path": "assets/g03/ingredients/item_stone.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "石",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          20,
+          25,
+          236,
+          230
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_soy_paste",
+      "path": "assets/g03/ingredients/item_soy_paste.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "醬",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          48,
+          47,
+          207,
+          208
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_oil",
+      "path": "assets/g03/ingredients/item_oil.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "油",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          48,
+          41,
+          207,
+          214
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_salt",
+      "path": "assets/g03/ingredients/item_salt.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "鹽",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          49,
+          212,
+          207
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_honey",
+      "path": "assets/g03/ingredients/item_honey.png",
+      "category": "ingredients",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "蜜",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          47,
+          23,
+          208,
+          232
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_joy",
+      "path": "assets/g03/emotions/item_joy.png",
+      "category": "emotions",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "喜",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          36,
+          16,
+          219,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_anger",
+      "path": "assets/g03/emotions/item_anger.png",
+      "category": "emotions",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "怒",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          35,
+          16,
+          221,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_sadness",
+      "path": "assets/g03/emotions/item_sadness.png",
+      "category": "emotions",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "哀",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          37,
+          16,
+          219,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_delight",
+      "path": "assets/g03/emotions/item_delight.png",
+      "category": "emotions",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "樂",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          38,
+          16,
+          218,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_pearl",
+      "path": "assets/g03/treasures/item_pearl.png",
+      "category": "treasures",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "珠",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          40,
+          54,
+          215,
+          202
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_jade",
+      "path": "assets/g03/treasures/item_jade.png",
+      "category": "treasures",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "玉",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          24,
+          213,
+          232
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_treasure",
+      "path": "assets/g03/treasures/item_treasure.png",
+      "category": "treasures",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "寶",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          42,
+          16,
+          214,
+          239
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_coin",
+      "path": "assets/g03/treasures/item_coin.png",
+      "category": "treasures",
+      "purpose": "한자 학습 및 분류",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "hanja": "錢",
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          38,
+          23,
+          217,
+          233
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "teapot_01",
+      "path": "assets/g03/tools/teapot_01.png",
+      "category": "tools",
+      "purpose": "차 제조 도구",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 256.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          30,
+          49,
+          481,
+          463
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "teapot_02",
+      "path": "assets/g03/tools/teapot_02.png",
+      "category": "tools",
+      "purpose": "차 제조 도구",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 256.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          37,
+          38,
+          474,
+          474
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "teapot_03",
+      "path": "assets/g03/tools/teapot_03.png",
+      "category": "tools",
+      "purpose": "차 제조 도구",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 256.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          26,
+          51,
+          486,
+          460
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "teacup_empty",
+      "path": "assets/g03/tools/teacup_empty.png",
+      "category": "tools",
+      "purpose": "차 제조 및 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          16,
+          238,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_chrysanthemum",
+      "path": "assets/g03/tools/tea_chrysanthemum.png",
+      "category": "tools",
+      "purpose": "차 제조 및 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          16,
+          238,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_honey",
+      "path": "assets/g03/tools/tea_honey.png",
+      "category": "tools",
+      "purpose": "차 제조 및 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          16,
+          238,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_green",
+      "path": "assets/g03/tools/tea_green.png",
+      "category": "tools",
+      "purpose": "차 제조 및 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          16,
+          238,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_tea_leaf",
+      "path": "assets/g03/tools/item_tea_leaf.png",
+      "category": "tools",
+      "purpose": "추가 차 제조 재료",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          18,
+          20,
+          238,
+          235
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_jujube",
+      "path": "assets/g03/tools/item_jujube.png",
+      "category": "tools",
+      "purpose": "추가 차 제조 재료",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          16,
+          16,
+          239,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_omija",
+      "path": "assets/g03/tools/item_omija.png",
+      "category": "tools",
+      "purpose": "추가 차 제조 재료",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          27,
+          34,
+          228,
+          222
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "item_ginseng",
+      "path": "assets/g03/tools/item_ginseng.png",
+      "category": "tools",
+      "purpose": "추가 차 제조 재료",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          18,
+          16,
+          237,
+          240
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_jujube",
+      "path": "assets/g03/tools/tea_jujube.png",
+      "category": "tools",
+      "purpose": "완성 차 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          20,
+          238,
+          236
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_omija",
+      "path": "assets/g03/tools/tea_omija.png",
+      "category": "tools",
+      "purpose": "완성 차 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          19,
+          21,
+          236,
+          234
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "tea_ginseng",
+      "path": "assets/g03/tools/tea_ginseng.png",
+      "category": "tools",
+      "purpose": "완성 차 대접",
+      "width": 256,
+      "height": 256,
+      "anchor": {
+        "x": 128.0,
+        "y": 128.0
+      },
+      "maxObjectSize": 224,
+      "actual": {
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          17,
+          19,
+          238,
+          237
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_plum",
+      "path": "assets/g03/decorations/deco_plum.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          114,
+          28,
+          397,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_orchid",
+      "path": "assets/g03/decorations/deco_orchid.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          99,
+          28,
+          413,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_chrysanthemum",
+      "path": "assets/g03/decorations/deco_chrysanthemum.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          111,
+          28,
+          401,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_bamboo",
+      "path": "assets/g03/decorations/deco_bamboo.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          138,
+          28,
+          373,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_celadon_vase",
+      "path": "assets/g03/decorations/deco_celadon_vase.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          124,
+          28,
+          388,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_celadon_jar",
+      "path": "assets/g03/decorations/deco_celadon_jar.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          47,
+          28,
+          465,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_lantern",
+      "path": "assets/g03/decorations/deco_lantern.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          101,
+          28,
+          411,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_windbell",
+      "path": "assets/g03/decorations/deco_windbell.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          158,
+          28,
+          354,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_tea_table",
+      "path": "assets/g03/decorations/deco_tea_table.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          49,
+          59,
+          462,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_cushion",
+      "path": "assets/g03/decorations/deco_cushion.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          31,
+          100,
+          480,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_display_shelf",
+      "path": "assets/g03/decorations/deco_display_shelf.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          62,
+          33,
+          450,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "deco_folding_screen",
+      "path": "assets/g03/decorations/deco_folding_screen.png",
+      "category": "decorations",
+      "purpose": "상점 구매 및 찻집 배치",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          32,
+          35,
+          479,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "badge_tea_master",
+      "path": "assets/g03/rewards/badge_tea_master.png",
+      "category": "rewards",
+      "purpose": "최종 학습 보상",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 256.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          29,
+          26,
+          483,
+          486
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "treasure_teapot",
+      "path": "assets/g03/rewards/treasure_teapot.png",
+      "category": "rewards",
+      "purpose": "최종 학습 보상",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 256.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          26,
+          42,
+          486,
+          469
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "reward_chest_closed",
+      "path": "assets/g03/rewards/reward_chest_closed.png",
+      "category": "rewards",
+      "purpose": "최종 보물상자 개봉 전",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          150,
+          469,
+          488
+        ],
+        "hasTransparency": true
+      }
+    },
+    {
+      "id": "reward_chest_open",
+      "path": "assets/g03/rewards/reward_chest_open.png",
+      "category": "rewards",
+      "purpose": "최종 보물상자 개봉 후",
+      "width": 512,
+      "height": 512,
+      "anchor": {
+        "x": 256.0,
+        "y": 488.0
+      },
+      "maxObjectSize": 460,
+      "actual": {
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "format": "PNG",
+        "bbox": [
+          43,
+          32,
+          469,
+          488
+        ],
+        "hasTransparency": true
+      }
+    }
+  ],
+  "pathResolution": "relative to project root (manifest location); from games/g03-tea-shop use ../../ or URL relative to manifest",
+  "assetCount": 91,
+  "assetsById": {
+    "tea_house_bg": "assets/g03/backgrounds/tea_house_bg.webp",
+    "dasan_idle": "assets/g03/characters/dasan_idle.png",
+    "dasan_guide": "assets/g03/characters/dasan_guide.png",
+    "dasan_brew": "assets/g03/characters/dasan_brew.png",
+    "dasan_correct": "assets/g03/characters/dasan_correct.png",
+    "dasan_encourage": "assets/g03/characters/dasan_encourage.png",
+    "dasan_clear": "assets/g03/characters/dasan_clear.png",
+    "ahak_idle": "assets/g03/characters/ahak_idle.png",
+    "ahak_guide": "assets/g03/characters/ahak_guide.png",
+    "ahak_brew": "assets/g03/characters/ahak_brew.png",
+    "ahak_correct": "assets/g03/characters/ahak_correct.png",
+    "ahak_encourage": "assets/g03/characters/ahak_encourage.png",
+    "ahak_clear": "assets/g03/characters/ahak_clear.png",
+    "cheongjeong_idle": "assets/g03/characters/cheongjeong_idle.png",
+    "cheongjeong_guide": "assets/g03/characters/cheongjeong_guide.png",
+    "cheongjeong_brew": "assets/g03/characters/cheongjeong_brew.png",
+    "cheongjeong_correct": "assets/g03/characters/cheongjeong_correct.png",
+    "cheongjeong_encourage": "assets/g03/characters/cheongjeong_encourage.png",
+    "cheongjeong_clear": "assets/g03/characters/cheongjeong_clear.png",
+    "customer_scholar_idle": "assets/g03/characters/customer_scholar_idle.png",
+    "customer_scholar_happy": "assets/g03/characters/customer_scholar_happy.png",
+    "customer_scholar_retry": "assets/g03/characters/customer_scholar_retry.png",
+    "customer_lady_idle": "assets/g03/characters/customer_lady_idle.png",
+    "customer_lady_happy": "assets/g03/characters/customer_lady_happy.png",
+    "customer_lady_retry": "assets/g03/characters/customer_lady_retry.png",
+    "customer_elder_idle": "assets/g03/characters/customer_elder_idle.png",
+    "customer_elder_happy": "assets/g03/characters/customer_elder_happy.png",
+    "customer_elder_retry": "assets/g03/characters/customer_elder_retry.png",
+    "customer_merchant_idle": "assets/g03/characters/customer_merchant_idle.png",
+    "customer_merchant_happy": "assets/g03/characters/customer_merchant_happy.png",
+    "customer_merchant_retry": "assets/g03/characters/customer_merchant_retry.png",
+    "customer_child_idle": "assets/g03/characters/customer_child_idle.png",
+    "customer_child_happy": "assets/g03/characters/customer_child_happy.png",
+    "customer_child_retry": "assets/g03/characters/customer_child_retry.png",
+    "customer_monk_idle": "assets/g03/characters/customer_monk_idle.png",
+    "customer_monk_happy": "assets/g03/characters/customer_monk_happy.png",
+    "customer_monk_retry": "assets/g03/characters/customer_monk_retry.png",
+    "item_medicinal_herb": "assets/g03/ingredients/item_medicinal_herb.png",
+    "item_grass": "assets/g03/ingredients/item_grass.png",
+    "item_flower": "assets/g03/ingredients/item_flower.png",
+    "item_tree": "assets/g03/ingredients/item_tree.png",
+    "item_plum_blossom": "assets/g03/ingredients/item_plum_blossom.png",
+    "item_orchid": "assets/g03/ingredients/item_orchid.png",
+    "item_chrysanthemum": "assets/g03/ingredients/item_chrysanthemum.png",
+    "item_bamboo": "assets/g03/ingredients/item_bamboo.png",
+    "item_water": "assets/g03/ingredients/item_water.png",
+    "item_fire": "assets/g03/ingredients/item_fire.png",
+    "item_soil": "assets/g03/ingredients/item_soil.png",
+    "item_stone": "assets/g03/ingredients/item_stone.png",
+    "item_soy_paste": "assets/g03/ingredients/item_soy_paste.png",
+    "item_oil": "assets/g03/ingredients/item_oil.png",
+    "item_salt": "assets/g03/ingredients/item_salt.png",
+    "item_honey": "assets/g03/ingredients/item_honey.png",
+    "item_joy": "assets/g03/emotions/item_joy.png",
+    "item_anger": "assets/g03/emotions/item_anger.png",
+    "item_sadness": "assets/g03/emotions/item_sadness.png",
+    "item_delight": "assets/g03/emotions/item_delight.png",
+    "item_pearl": "assets/g03/treasures/item_pearl.png",
+    "item_jade": "assets/g03/treasures/item_jade.png",
+    "item_treasure": "assets/g03/treasures/item_treasure.png",
+    "item_coin": "assets/g03/treasures/item_coin.png",
+    "teapot_01": "assets/g03/tools/teapot_01.png",
+    "teapot_02": "assets/g03/tools/teapot_02.png",
+    "teapot_03": "assets/g03/tools/teapot_03.png",
+    "teacup_empty": "assets/g03/tools/teacup_empty.png",
+    "tea_chrysanthemum": "assets/g03/tools/tea_chrysanthemum.png",
+    "tea_honey": "assets/g03/tools/tea_honey.png",
+    "tea_green": "assets/g03/tools/tea_green.png",
+    "item_tea_leaf": "assets/g03/tools/item_tea_leaf.png",
+    "item_jujube": "assets/g03/tools/item_jujube.png",
+    "item_omija": "assets/g03/tools/item_omija.png",
+    "item_ginseng": "assets/g03/tools/item_ginseng.png",
+    "tea_jujube": "assets/g03/tools/tea_jujube.png",
+    "tea_omija": "assets/g03/tools/tea_omija.png",
+    "tea_ginseng": "assets/g03/tools/tea_ginseng.png",
+    "deco_plum": "assets/g03/decorations/deco_plum.png",
+    "deco_orchid": "assets/g03/decorations/deco_orchid.png",
+    "deco_chrysanthemum": "assets/g03/decorations/deco_chrysanthemum.png",
+    "deco_bamboo": "assets/g03/decorations/deco_bamboo.png",
+    "deco_celadon_vase": "assets/g03/decorations/deco_celadon_vase.png",
+    "deco_celadon_jar": "assets/g03/decorations/deco_celadon_jar.png",
+    "deco_lantern": "assets/g03/decorations/deco_lantern.png",
+    "deco_windbell": "assets/g03/decorations/deco_windbell.png",
+    "deco_tea_table": "assets/g03/decorations/deco_tea_table.png",
+    "deco_cushion": "assets/g03/decorations/deco_cushion.png",
+    "deco_display_shelf": "assets/g03/decorations/deco_display_shelf.png",
+    "deco_folding_screen": "assets/g03/decorations/deco_folding_screen.png",
+    "badge_tea_master": "assets/g03/rewards/badge_tea_master.png",
+    "treasure_teapot": "assets/g03/rewards/treasure_teapot.png",
+    "reward_chest_closed": "assets/g03/rewards/reward_chest_closed.png",
+    "reward_chest_open": "assets/g03/rewards/reward_chest_open.png"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G03",
+  "manifestPath": "asset-manifest.json",
+  "levels": [
+    {
+      "level": 1,
+      "name": "새내기 찻집",
+      "unlockCompleted": 0
+    },
+    {
+      "level": 2,
+      "name": "향기로운 찻집",
+      "unlockCompleted": 3
+    },
+    {
+      "level": 3,
+      "name": "소문난 찻집",
+      "unlockCompleted": 6
+    },
+    {
+      "level": 4,
+      "name": "청자골 명인 찻집",
+      "unlockCompleted": 10
+    }
+  ],
+  "coordinateSystem": "Normalized 1920x1080 background; rear layout v2.2; position is sprite anchor; width relative to scene; layers below actors.",
+  "decorations": [
+    {
+      "id": "plum",
+      "name": "매화 화분",
+      "assetId": "deco_plum",
+      "price": 50,
+      "unlockCompleted": 1,
+      "slot": "rear_plum",
+      "position": {
+        "x": 0.217,
+        "y": 0.326
+      },
+      "displayWidthRatio": 0.052,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "orchid",
+      "name": "난초 화분",
+      "assetId": "deco_orchid",
+      "price": 60,
+      "unlockCompleted": 2,
+      "slot": "rear_orchid",
+      "position": {
+        "x": 0.382,
+        "y": 0.453
+      },
+      "displayWidthRatio": 0.06,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "chrysanthemum",
+      "name": "국화 화분",
+      "assetId": "deco_chrysanthemum",
+      "price": 75,
+      "unlockCompleted": 3,
+      "slot": "rear_chrysanthemum",
+      "position": {
+        "x": 0.465,
+        "y": 0.453
+      },
+      "displayWidthRatio": 0.06,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "bamboo",
+      "name": "대나무 화분",
+      "assetId": "deco_bamboo",
+      "price": 90,
+      "unlockCompleted": 4,
+      "slot": "rear_bamboo",
+      "position": {
+        "x": 0.748,
+        "y": 0.557
+      },
+      "displayWidthRatio": 0.075,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "celadon_vase",
+      "name": "청자 매병",
+      "assetId": "deco_celadon_vase",
+      "price": 100,
+      "unlockCompleted": 4,
+      "slot": "rear_celadon_vase",
+      "position": {
+        "x": 0.217,
+        "y": 0.401
+      },
+      "displayWidthRatio": 0.045,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "celadon_jar",
+      "name": "청자 항아리",
+      "assetId": "deco_celadon_jar",
+      "price": 125,
+      "unlockCompleted": 5,
+      "slot": "rear_celadon_jar",
+      "position": {
+        "x": 0.545,
+        "y": 0.453
+      },
+      "displayWidthRatio": 0.057,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "lantern",
+      "name": "전통 한지등",
+      "assetId": "deco_lantern",
+      "price": 75,
+      "unlockCompleted": 3,
+      "slot": "rear_lantern",
+      "position": {
+        "x": 0.217,
+        "y": 0.473
+      },
+      "displayWidthRatio": 0.047,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "toggle_light",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "windbell",
+      "name": "전통 풍경",
+      "assetId": "deco_windbell",
+      "price": 90,
+      "unlockCompleted": 4,
+      "slot": "rear_windbell",
+      "position": {
+        "x": 0.835,
+        "y": 0.175
+      },
+      "displayWidthRatio": 0.048,
+      "anchor": {
+        "x": 256,
+        "y": 28
+      },
+      "interaction": "swing_and_sound",
+      "unique": true,
+      "renderLayer": 12
+    },
+    {
+      "id": "tea_table",
+      "name": "전통 다과상",
+      "assetId": "deco_tea_table",
+      "price": 125,
+      "unlockCompleted": 5,
+      "slot": "rear_tea_table",
+      "position": {
+        "x": 0.942,
+        "y": 0.545
+      },
+      "displayWidthRatio": 0.108,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 16
+    },
+    {
+      "id": "cushion",
+      "name": "전통 방석",
+      "assetId": "deco_cushion",
+      "price": 50,
+      "unlockCompleted": 3,
+      "slot": "rear_cushion",
+      "position": {
+        "x": 0.943,
+        "y": 0.6
+      },
+      "displayWidthRatio": 0.085,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 18
+    },
+    {
+      "id": "display_shelf",
+      "name": "청자 진열장",
+      "assetId": "deco_display_shelf",
+      "price": 200,
+      "unlockCompleted": 7,
+      "slot": "rear_display_shelf",
+      "position": {
+        "x": 0.052,
+        "y": 0.65
+      },
+      "displayWidthRatio": 0.09,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "inspect",
+      "unique": true,
+      "renderLayer": 12
+    },
+    {
+      "id": "folding_screen",
+      "name": "사군자 병풍",
+      "assetId": "deco_folding_screen",
+      "price": 250,
+      "unlockCompleted": 9,
+      "slot": "rear_folding_screen",
+      "position": {
+        "x": 0.655,
+        "y": 0.465
+      },
+      "displayWidthRatio": 0.13,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "interaction": "show_four_gentlemen",
+      "unique": true,
+      "renderLayer": 12
+    }
+  ],
+  "purchasePolicy": {
+    "requireUnlocked": true,
+    "requireFunds": true,
+    "uniqueOwnership": true,
+    "refund": false
+  }
+}

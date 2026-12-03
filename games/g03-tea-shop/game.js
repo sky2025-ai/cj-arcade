@@ -2,7 +2,7 @@ import {loadHanja} from '../../js/data-loader.js';
 import {attemptScore,sumScores,getStars} from '../../js/scoring.js';
 import {recordResult,getSettings,updateSettings} from '../../js/storage.js';
 import {createEffects,createCombo} from '../../js/effects.js';
-import {createG03Audio} from './g03-audio.js?v=2.5';
+import {createG03Audio} from './g03-audio.js?v=3.0';
 import {getCollection} from '../../js/rewards.js';
 const ROOT=new URL('../../',import.meta.url), $=s=>document.querySelector(s), app=$('#app');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

@@ -1,0 +1,7 @@
+GLES renderer: b'llvmpipe (LLVM 19.1.7, 256 bits)' version: b'OpenGL ES 3.2 Mesa 25.0.7-2'
+PASS shader VS
+PASS shader FS
+PASS P07 front 0 vertices 25317 triangles 49920
+PASS P07 side 0 vertices 25317 triangles 49920
+PASS P07 top 0 vertices 25317 triangles 49920
+PASS P07 front 180 vertices 25317 triangles 49920

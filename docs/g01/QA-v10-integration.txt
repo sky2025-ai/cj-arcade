@@ -1,0 +1,6 @@
+M01 shape gate blocks progression before four successful actions
+M01: real pointer wrong action rejected; four correct actions unlock next stage, not next mission
+M01: final-stage fixture + actual save button completes mission and unlocks only M02
+Completion + art storage reloaded without duplicate unlock (mock storage)
+M07 launch with explicit prior-completion fixture selects P07, not P05
+No page errors. Injected modules/mock fetch/storage; stage and prior-completion fixtures; no end-to-end firing.

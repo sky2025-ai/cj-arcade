@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import {PALETTE,BRUSH,paintStroke,glazeMetrics,kilnInit,kilnAction,kilnTick} from '../../games/g01-pottery/modules/glazing.js';
+import {newWork,fireTick} from '../../games/g01-pottery/modules/model.js';
+assert.equal(Object.keys(PALETTE).length,6);assert.equal(Object.keys(BRUSH).length,3);
+const w=newWork();const cells=[{id:'a',x:0,y:0},{id:'b',x:40,y:0}];w.brush='small';const seen=new Set();paintStroke(w,cells,0,0,seen);paintStroke(w,cells,0,0,seen);assert.equal(w.coats.a,1);assert.equal(glazeMetrics(w,cells).coverage,50);w.brush='large';paintStroke(w,cells,0,0,new Set());assert.equal(glazeMetrics(w,cells).total,100);paintStroke(w,cells,0,0,new Set());assert.ok(glazeMetrics(w,cells).total<100);
+for(const need of [8,12]){const x=newWork();kilnInit(x);kilnAction(x,'open');assert.equal(x.kilnPhase,'load');for(const a of ['load','close','start'])kilnAction(x,a);x.heat=75;for(let i=0;i<need*10+1&&x.kilnPhase==='firing';i++){if(x.heat<65)kilnAction(x,'wood');kilnTick(x,.1,fireTick,need)}assert.equal(x.kilnPhase,'cooling');kilnAction(x,'open');assert.equal(x.kilnPhase,'cooling');for(let i=0;i<41;i++)kilnTick(x,.1,fireTick,need);assert.equal(x.kilnPhase,'ready');kilnAction(x,'open');assert.equal(x.kilnPhase,'revealed')}
+console.log('PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates');

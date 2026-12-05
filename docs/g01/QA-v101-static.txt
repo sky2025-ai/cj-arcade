@@ -1,0 +1,4 @@
+Original files: 197; missing: 0
+Changed: ['games/g01-pottery/game.js', 'games/g01-pottery/index.html', 'games/g01-pottery/modules/hanja-learning.js', 'games/g01-pottery/style.css']
+JS syntax: 15/15; relative imports: 44/44
+All other original files byte-identical, including mission.js, data, assets, production modules.

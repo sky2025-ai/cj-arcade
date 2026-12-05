@@ -1,0 +1,13 @@
+PASS P01 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P02 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P03 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P04 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P05 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P06 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS 6 target profiles, local deformation, shape scores
+PASS wheel angular wrap and speed
+PASS trace coverage, uncarved fill rejected
+PASS firing, weighted scoring, grade boundary
+PASS storage round trip, isolated key
+PASS V0.3 carve/fill/clean order, no duplicate coverage, 100-point quality
+PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates

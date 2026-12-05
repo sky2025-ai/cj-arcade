@@ -1,0 +1,5 @@
+Six ordinary cards; special teapot; mission UI absent
+P07 selected; old active mission preserved byte-for-byte; shape advances without answer
+24 optional read-only cards; no quiz
+390px no horizontal overflow
+Page errors: 0

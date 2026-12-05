@@ -1,0 +1,6 @@
+Original 161 files; missing 0; changed 6: README_G01_PROTOTYPE.md, data/g01/mission-m07-design.json, games/g01-pottery/game.js, games/g01-pottery/index.html, games/g01-pottery/modules/hanja-learning.js, games/g01-pottery/style.css
+Original craft modules unchanged 12; D03 unchanged
+Allocation JSON exact match
+8 RGBA PNGs + manifest byte-identical to learning package; alpha bounds <=224
+JS syntax 15/15, relative imports 45/45
+No G03/G06/common paths in package

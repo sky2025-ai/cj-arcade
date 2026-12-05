@@ -1,0 +1,5 @@
+PASS general 6 / special P05
+PASS actual pointer carving, filling, cleaning, glazing and stage gates
+PASS plate events 352
+viewer Canvas 대체 · Error: WebGL unavailable
+PASS gallery, PNG, certificate, export actual JS mesh+texture, no page errors

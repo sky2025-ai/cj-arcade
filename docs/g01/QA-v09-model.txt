@@ -1,0 +1,22 @@
+=== test-v09-learning.mjs ===
+PASS allocation 24/6, foreign/duplicate/missing rejected, 10 shape cases, 12 pattern cases, progress whitelist and corrupt storage fallback
+=== test-v082.mjs ===
+PASS plate shallow mesh 25317 49920 2.0090000000000003 0.8694999999999999
+PASS top carve/fill/clean, glaze coverage 1185
+PASS serialization, actual profile changes
+=== test-assembly-v081.mjs ===
+PASS spout 27458 54000
+PASS handle 28383 55728
+PASS lid 28773 56368
+PASS knob 29163 57008
+PASS legacy automatic geometry, manual weighted score
+PASS serialization, invalidation, parameter changes actual mesh
+=== test-model.mjs ===
+PASS all target profiles, local deformation, shape scores
+PASS wheel angular wrap and speed
+PASS trace coverage, uncarved fill rejected
+PASS firing, weighted scoring, grade boundary
+PASS storage round trip, isolated key
+PASS V0.3 carve/fill/clean order, no duplicate coverage, 100-point quality
+=== test-glazing.mjs ===
+PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates

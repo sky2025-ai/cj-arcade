@@ -1,0 +1,7 @@
+PASS injected modules, 6 saved works
+Canvas 대체 · Error: WebGL unavailable
+Traceback (most recent call last):
+  File "/mnt/data/g01_v07/docs/g01/test-v07-injected.py", line 26, in <module>
+    page.locator('#gallery .art').nth(j).get_by_role('button',name='작품 감상',exact=True).click();page.wait_for_timeout(300);print(page.locator('#view-engine').inner_text(),flush=True);assert 'WebGL 실제' in page.locator('#view-engine').inner_text();page.locator('#view-canvas').screenshot(path=str(out/f'pot-{6-j}.png'));print('PASS actual WebGL',6-j,flush=True);page.locator('#view-close').click()
+                                                                                                                                                                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

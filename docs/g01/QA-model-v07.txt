@@ -1,0 +1,29 @@
+PASS 6 target profiles, local deformation, shape scores
+PASS wheel angular wrap and speed
+PASS trace coverage, uncarved fill rejected
+PASS firing, weighted scoring, grade boundary
+PASS storage round trip, isolated key
+PASS V0.3 carve/fill/clean order, no duplicate coverage, 100-point quality
+PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates
+
+Unchanged original files:
+games/g01-pottery/style.css
+games/g01-pottery/modules/save.js
+games/g01-pottery/modules/model.js
+games/g01-pottery/modules/glazing.js
+games/g01-pottery/modules/render.js
+games/g01-pottery/modules/assets.js
+games/g01-pottery/modules/shaping.js
+games/g01-pottery/modules/inlay.js
+games/g01-pottery/modules/patterns.js
+Changed/new:
+games/g01-pottery/index.html
+games/g01-pottery/game.js
+games/g01-pottery/modules/ceramic3d.js
+games/g01-pottery/modules/gallery.js
+PASS P01 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P02 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P03 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P04 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P05 32 exact profile samples, actual deformation, legacy geometry, no mutation
+PASS P06 32 exact profile samples, actual deformation, legacy geometry, no mutation

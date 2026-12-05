@@ -1,0 +1,737 @@
+{
+  "version": 2,
+  "gameId": "G01",
+  "phase": 1,
+  "basePath": "../../",
+  "pathBase": "projectRoot",
+  "assets": [
+    {
+      "id": "pottery_workshop_bg",
+      "resourceId": "A01",
+      "path": "assets/g01/backgrounds/pottery_workshop_bg.webp",
+      "category": "backgrounds",
+      "source": "new",
+      "status": "review_required",
+      "width": 1920,
+      "height": 1080,
+      "transparent": false,
+      "anchor": {
+        "x": 960,
+        "y": 540
+      },
+      "anchorType": "center"
+    },
+    {
+      "id": "pottery_kiln_bg",
+      "resourceId": "A02",
+      "path": "assets/g01/backgrounds/pottery_kiln_bg.webp",
+      "category": "backgrounds",
+      "source": "new",
+      "status": "ready",
+      "width": 1920,
+      "height": 1080,
+      "transparent": false,
+      "anchor": {
+        "x": 960,
+        "y": 540
+      },
+      "anchorType": "center"
+    },
+    {
+      "id": "pottery_gallery_bg",
+      "resourceId": "A03",
+      "path": "assets/g01/backgrounds/pottery_gallery_bg.webp",
+      "category": "backgrounds",
+      "source": "new",
+      "status": "ready",
+      "width": 1920,
+      "height": 1080,
+      "transparent": false,
+      "anchor": {
+        "x": 960,
+        "y": 540
+      },
+      "anchorType": "center"
+    },
+    {
+      "id": "wheel_base",
+      "resourceId": "B01",
+      "path": "assets/g01/tools/wheel_base.png",
+      "category": "tools",
+      "source": "new",
+      "status": "ready",
+      "width": 768,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 384,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "maxObjectSize": {
+        "width": 720,
+        "height": 464
+      }
+    },
+    {
+      "id": "item_clay",
+      "resourceId": "B02",
+      "path": "assets/g01/materials/item_clay.png",
+      "category": "materials",
+      "source": "new",
+      "status": "ready",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "anchorType": "center",
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      }
+    },
+    {
+      "id": "dasan_pottery_guide",
+      "resourceId": "C01",
+      "path": "assets/g01/characters/dasan_pottery_guide.png",
+      "category": "characters",
+      "source": "new",
+      "status": "ready",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "maxObjectSize": {
+        "width": 460,
+        "height": 460
+      },
+      "fallbackPath": "assets/g03/characters/dasan_guide.png",
+      "visualNote": "사용자 선택: 최초 도공 복장 및 청자 소지, 감정 시 선비 복장으로 전환"
+    },
+    {
+      "id": "ahak_shaping",
+      "resourceId": "C02",
+      "path": "assets/g01/characters/ahak_shaping.png",
+      "category": "characters",
+      "source": "new",
+      "status": "ready",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "maxObjectSize": {
+        "width": 460,
+        "height": 460
+      }
+    },
+    {
+      "id": "cheongjeong_glazing",
+      "resourceId": "C04",
+      "path": "assets/g01/characters/cheongjeong_glazing.png",
+      "category": "characters",
+      "source": "new",
+      "status": "ready",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "maxObjectSize": {
+        "width": 460,
+        "height": 460
+      }
+    },
+    {
+      "id": "dasan_inspect",
+      "resourceId": "C05",
+      "path": "assets/g01/characters/dasan_inspect.png",
+      "category": "characters",
+      "source": "new",
+      "status": "ready",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "maxObjectSize": {
+        "width": 460,
+        "height": 460
+      }
+    },
+    {
+      "id": "item_water",
+      "path": "assets/g03/ingredients/item_water.png",
+      "category": "materials",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "anchor": {
+        "x": 128,
+        "y": 128
+      }
+    },
+    {
+      "id": "item_soil",
+      "path": "assets/g03/ingredients/item_soil.png",
+      "category": "materials",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "anchor": {
+        "x": 128,
+        "y": 128
+      }
+    },
+    {
+      "id": "item_stone",
+      "path": "assets/g03/ingredients/item_stone.png",
+      "category": "materials",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "anchor": {
+        "x": 128,
+        "y": 128
+      }
+    },
+    {
+      "id": "dasan_idle",
+      "path": "assets/g03/characters/dasan_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "dasan_guide",
+      "path": "assets/g03/characters/dasan_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "dasan_correct",
+      "path": "assets/g03/characters/dasan_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "dasan_encourage",
+      "path": "assets/g03/characters/dasan_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "dasan_clear",
+      "path": "assets/g03/characters/dasan_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "ahak_idle",
+      "path": "assets/g03/characters/ahak_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "ahak_guide",
+      "path": "assets/g03/characters/ahak_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "ahak_correct",
+      "path": "assets/g03/characters/ahak_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "ahak_encourage",
+      "path": "assets/g03/characters/ahak_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "ahak_clear",
+      "path": "assets/g03/characters/ahak_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "cheongjeong_idle",
+      "path": "assets/g03/characters/cheongjeong_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "cheongjeong_guide",
+      "path": "assets/g03/characters/cheongjeong_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "cheongjeong_correct",
+      "path": "assets/g03/characters/cheongjeong_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "cheongjeong_encourage",
+      "path": "assets/g03/characters/cheongjeong_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "cheongjeong_clear",
+      "path": "assets/g03/characters/cheongjeong_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter"
+    },
+    {
+      "id": "deco_pottery_stand",
+      "resourceId": "D03",
+      "path": "assets/g01/deco/deco_pottery_stand.png",
+      "category": "deco",
+      "source": "existing generated artwork",
+      "status": "ready",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottom",
+      "surfaceAnchor": {
+        "x": 256,
+        "y": 221
+      }
+    }
+  ],
+  "reusedAssets": [
+    {
+      "id": "dasan_idle",
+      "path": "assets/g03/characters/dasan_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "dasan_guide",
+      "path": "assets/g03/characters/dasan_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "dasan_correct",
+      "path": "assets/g03/characters/dasan_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "dasan_encourage",
+      "path": "assets/g03/characters/dasan_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "dasan_clear",
+      "path": "assets/g03/characters/dasan_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "ahak_idle",
+      "path": "assets/g03/characters/ahak_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "ahak_guide",
+      "path": "assets/g03/characters/ahak_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "ahak_correct",
+      "path": "assets/g03/characters/ahak_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "ahak_encourage",
+      "path": "assets/g03/characters/ahak_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "ahak_clear",
+      "path": "assets/g03/characters/ahak_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "cheongjeong_idle",
+      "path": "assets/g03/characters/cheongjeong_idle.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "cheongjeong_guide",
+      "path": "assets/g03/characters/cheongjeong_guide.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "cheongjeong_correct",
+      "path": "assets/g03/characters/cheongjeong_correct.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "cheongjeong_encourage",
+      "path": "assets/g03/characters/cheongjeong_encourage.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    },
+    {
+      "id": "cheongjeong_clear",
+      "path": "assets/g03/characters/cheongjeong_clear.png",
+      "category": "characters",
+      "source": "reuse_g03",
+      "status": "existing",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "anchor": {
+        "x": 256,
+        "y": 488
+      },
+      "anchorType": "bottomCenter",
+      "anchorNote": "기존 설계 기준 앵커; 실제 G03 알파 경계는 파일별로 다름"
+    }
+  ],
+  "assetsById": {
+    "pottery_workshop_bg": "assets/g01/backgrounds/pottery_workshop_bg.webp",
+    "pottery_kiln_bg": "assets/g01/backgrounds/pottery_kiln_bg.webp",
+    "pottery_gallery_bg": "assets/g01/backgrounds/pottery_gallery_bg.webp",
+    "wheel_base": "assets/g01/tools/wheel_base.png",
+    "item_clay": "assets/g01/materials/item_clay.png",
+    "dasan_pottery_guide": "assets/g01/characters/dasan_pottery_guide.png",
+    "ahak_shaping": "assets/g01/characters/ahak_shaping.png",
+    "cheongjeong_glazing": "assets/g01/characters/cheongjeong_glazing.png",
+    "dasan_inspect": "assets/g01/characters/dasan_inspect.png",
+    "dasan_idle": "assets/g03/characters/dasan_idle.png",
+    "dasan_guide": "assets/g03/characters/dasan_guide.png",
+    "dasan_correct": "assets/g03/characters/dasan_correct.png",
+    "dasan_encourage": "assets/g03/characters/dasan_encourage.png",
+    "dasan_clear": "assets/g03/characters/dasan_clear.png",
+    "ahak_idle": "assets/g03/characters/ahak_idle.png",
+    "ahak_guide": "assets/g03/characters/ahak_guide.png",
+    "ahak_correct": "assets/g03/characters/ahak_correct.png",
+    "ahak_encourage": "assets/g03/characters/ahak_encourage.png",
+    "ahak_clear": "assets/g03/characters/ahak_clear.png",
+    "cheongjeong_idle": "assets/g03/characters/cheongjeong_idle.png",
+    "cheongjeong_guide": "assets/g03/characters/cheongjeong_guide.png",
+    "cheongjeong_correct": "assets/g03/characters/cheongjeong_correct.png",
+    "cheongjeong_encourage": "assets/g03/characters/cheongjeong_encourage.png",
+    "cheongjeong_clear": "assets/g03/characters/cheongjeong_clear.png",
+    "item_water": "assets/g03/ingredients/item_water.png",
+    "item_soil": "assets/g03/ingredients/item_soil.png",
+    "item_stone": "assets/g03/ingredients/item_stone.png"
+  }
+}

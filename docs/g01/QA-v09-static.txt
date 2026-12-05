@@ -1,0 +1,11 @@
+V0.8.2 baseline: 146 files; missing 0
+JavaScript syntax: 14/14
+Relative imports: 43/43
+Exact allocation g01.json from final V1.0 ZIP: PASS
+12 craft modules and D03 exact bytes: PASS
+Protected G03/G06/common paths absent: PASS
+Changed original files:
+data/g01/craft-event-contract.json
+games/g01-pottery/game.js
+games/g01-pottery/index.html
+games/g01-pottery/style.css

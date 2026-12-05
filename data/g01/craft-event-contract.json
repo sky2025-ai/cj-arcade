@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G01",
+  "eventName": "g01:craft",
+  "allocationSource": "data/hanja-allocation/g01.json",
+  "allowedHanjaIds": [
+    "H113",
+    "H114",
+    "H115",
+    "H116",
+    "H117",
+    "H118",
+    "H119",
+    "H120",
+    "H057",
+    "H058",
+    "H059",
+    "H060",
+    "H069",
+    "H070",
+    "H071",
+    "H072",
+    "H153",
+    "H154",
+    "H155",
+    "H156",
+    "H157",
+    "H158",
+    "H159",
+    "H160"
+  ],
+  "events": {
+    "shape_region": [
+      "上",
+      "中",
+      "下",
+      "形"
+    ],
+    "wheel_rotated": [
+      "形",
+      "技"
+    ],
+    "part_adjusted": [
+      "形",
+      "技"
+    ],
+    "part_crafted": [
+      "形",
+      "技"
+    ],
+    "part_attached": [
+      "上",
+      "中",
+      "間"
+    ],
+    "plate_pattern_selected": [
+      "龍",
+      "虎",
+      "鳳",
+      "鶴"
+    ],
+    "plate_surface_worked": [
+      "圖",
+      "畫",
+      "龍",
+      "虎",
+      "鳳",
+      "鶴"
+    ],
+    "shape_committed": [
+      "上",
+      "下",
+      "中",
+      "間",
+      "形"
+    ],
+    "pattern_selected": [
+      "龍",
+      "虎",
+      "鳳",
+      "鶴"
+    ]
+  },
+  "note": "조작 이벤트 자체는 학습 완료가 아님. 현재 학습 과제의 조건과 대조하여 판정. V0.9은 한자 수련 기록만 저장하며 숙달 및 종합 평가 미구현.",
+  "assessmentRules": {
+    "shape_committed": {
+      "unit": "normalized radius",
+      "indexRanges": {
+        "上": [
+          0,
+          10
+        ],
+        "中": [
+          11,
+          20
+        ],
+        "下": [
+          21,
+          31
+        ],
+        "間": [
+          0,
+          4
+        ]
+      },
+      "minimumChange": 0.008,
+      "directions": {
+        "上": "decrease",
+        "中": "increase",
+        "下": "increase",
+        "間": "increase mouth radius"
+      },
+      "fields": [
+        "index",
+        "before",
+        "after",
+        "mouthBefore",
+        "mouthAfter"
+      ],
+      "timing": "one committed gesture or range change"
+    },
+    "pattern_selected": {
+      "patternMap": {
+        "dragon": "龍",
+        "tiger": "虎",
+        "phoenix": "鳳",
+        "crane": "鶴"
+      },
+      "unassigned": "decoration only; never a learning target"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+GLES renderer: b'llvmpipe (LLVM 19.1.7, 256 bits)' version: b'OpenGL ES 3.2 Mesa 25.0.7-2'
+PASS shader VS
+PASS shader FS
+PASS P01 0 vertices 25414 triangles 50112
+PASS P02 0 vertices 25414 triangles 50112
+PASS P02 90 vertices 25414 triangles 50112
+PASS P02 180 vertices 25414 triangles 50112
+PASS P02 270 vertices 25414 triangles 50112
+PASS P03 0 vertices 25414 triangles 50112
+PASS P04 0 vertices 25414 triangles 50112
+PASS P05 0 vertices 25414 triangles 50112
+PASS P06 0 vertices 25414 triangles 50112

@@ -1,0 +1,9 @@
+PASS actual Chromium Canvas fallback, 6 saved works
+PASS fallback 6
+PASS fallback 5
+PASS fallback 4
+PASS fallback 3
+PASS fallback 2
+PASS fallback 1
+PASS 12 new pattern designs; old counts unchanged; blank and single filled sample texture [{'id': 'cloud', 'n': 156, 'legacy': 120, 'empty': True, 'ink': 67}, {'id': 'lotus', 'n': 336, 'legacy': 274, 'empty': True, 'ink': 68}, {'id': 'wave', 'n': 177, 'legacy': 118, 'empty': True, 'ink': 70}, {'id': 'crane', 'n': 215, 'legacy': 179, 'empty': True, 'ink': 69}, {'id': 'dragon', 'n': 194, 'legacy': 159, 'empty': True, 'ink': 69}, {'id': 'tiger', 'n': 191, 'legacy': 169, 'empty': True, 'ink': 66}, {'id': 'phoenix', 'n': 242, 'legacy': 200, 'empty': True, 'ink': 69}, {'id': 'plum', 'n': 237, 'legacy': 207, 'empty': True, 'ink': 66}, {'id': 'orchid', 'n': 303, 'legacy': 253, 'empty': True, 'ink': 60}, {'id': 'chrysanthemum', 'n': 280, 'legacy': 254, 'empty': True, 'ink': 60}, {'id': 'bamboo', 'n': 280, 'legacy': 227, 'empty': True, 'ink': 69}, {'id': 'rain', 'n': 118, 'legacy': 96, 'empty': True, 'ink': 69}]
+PASS fallback rotation UI, zoom 250%, PNG, certificate, mobile width, zero page errors

@@ -1,0 +1,9 @@
+PASS actual Chromium Canvas fallback, 6 saved works
+PASS fallback 6
+PASS fallback 5
+PASS fallback 4
+PASS fallback 3
+PASS fallback 2
+PASS fallback 1
+PASS 6 real meshes and saved-pattern UV maps exported
+PASS fallback rotation UI, zoom 250%, PNG, certificate, mobile width, zero page errors

@@ -1,0 +1,27 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import json,threading,http.server,functools
+root=Path(__file__).resolve().parents[2]; game=root/'games/g01-pottery'; out=root/'docs/g01/screenshots'
+server=http.server.ThreadingHTTPServer(('127.0.0.1',0),functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root)));threading.Thread(target=server.serve_forever,daemon=True).start()
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']); page=b.new_page(viewport={'width':1440,'height':1000},accept_downloads=True);errors=[];page.on('pageerror',lambda e:errors.append(str(e)));url=f'http://127.0.0.1:{server.server_port}/games/g01-pottery/'
+ try:
+  page.goto(url,timeout=5000);page.locator('#pottery option').first.wait_for(state='attached',timeout=5000);mode='HTTP + real localStorage'
+ except Exception:
+  page.close();page=b.new_page(viewport={'width':1440,'height':1000},accept_downloads=True);page.on('pageerror',lambda e:errors.append(str(e)));mode='Blob modules + mock localStorage'; html=(game/'index.html').read_text().replace('<script type="module" src="game.js"></script>','').replace('<link rel="stylesheet" href="style.css">','<style>'+ (game/'style.css').read_text()+'</style>');page.set_content(html)
+  files={str(f.relative_to(game)):f.read_text() for f in game.rglob('*.js')};page.evaluate(r'''files=>{window.mem={};Object.defineProperty(window,'localStorage',{configurable:true,value:{getItem:k=>mem[k]??null,setItem:(k,v)=>mem[k]=v}});const urls={};window.build=k=>{if(urls[k])return urls[k];let s=files[k].replace(/from ['"](\.[^'"]+)['"]/g,(_,rel)=>{const parts=k.split('/');parts.pop();for(const a of rel.split('/'))if(a==='..')parts.pop();else if(a!=='.')parts.push(a);return 'from '+JSON.stringify(build(parts.join('/')))});return urls[k]=URL.createObjectURL(new Blob([s],{type:'text/javascript'}))}}''',files)
+ print(mode,flush=True)
+ page.evaluate('''async mode=>{const get=k=>import(mode.startsWith('HTTP')?'./modules/'+k+'.js':build('modules/'+k+'.js'));const m=await get('model'),i=await get('inlay');let w=i.craftInit(m.newWork('P06'));w.stage=7;w.radii=m.target(w);w.quality={material:100,shape:98,pattern:96,glaze:95};w.traced=i.patternPoints(w).map((_,i)=>i);w.filled=[...w.traced];w.cleaned=[...w.traced];w.glaze='jade';w.glazingVersion=4;w.kilnPhase='revealed';w.reveal=3;w.stable=8;w.fireElapsed=8;let old={...structuredClone(w),id:'old-1',stage:8,saved:true,name:'기존 작품',glaze:'celadon'};localStorage.setItem('cheongjagol_g01_prototype_v1',JSON.stringify({version:1,active:w,artworks:[{work:old,score:90,date:'2026-12-01'}]}));if(!mode.startsWith('HTTP'))await import(build('game.js'))}''',mode)
+ if mode.startswith('HTTP'):page.reload()
+ page.locator('#next').click();page.locator('#viewer').wait_for();page.wait_for_timeout(300);page.screenshot(path=str(out/'11-celebration.png'));page.wait_for_timeout(5200);assert page.locator('#view-rank').is_visible();assert page.locator('#view-scores li:visible').count()==5
+ cv=page.locator('#view-canvas');box=cv.bounding_box();page.mouse.move(box['x']+box['width']/2,box['y']+box['height']/2);page.mouse.down();page.mouse.move(box['x']+box['width']/2+110,box['y']+box['height']/2,steps=8);page.mouse.up();page.wait_for_timeout(150);assert not page.locator('#view-angle').inner_text().startswith('0°');page.locator('#view-zoom').fill('250');page.locator('#view-mode').select_option('pan');page.mouse.move(box['x']+100,box['y']+100);page.mouse.down();page.mouse.move(box['x']+150,box['y']+145,steps=6);page.mouse.up();page.wait_for_timeout(150);page.screenshot(path=str(out/'12-viewer.png'));assert '250%' in page.locator('#view-angle').inner_text()
+ page.locator('#view-reset').click();page.locator('#view-nick').fill('어린이 도공');
+ for id,filename in [('view-png','artwork-sample.png'),('view-cert','certificate-sample.png')]:
+  with page.expect_download() as d:page.locator('#'+id).click()
+  d.value.save_as(str(out/filename))
+ page.locator('#view-close').click();page.locator('#next').click();assert page.locator('#gallery .art').count()==2;page.get_by_role('button',name='즐겨찾기',exact=True).first.click();page.get_by_role('button',name='대표 작품 지정',exact=True).first.click();page.locator('#gallery-filter').select_option('favorite');assert page.locator('#gallery .art').count()==1;page.locator('#gallery-filter').select_option('all');page.locator('#gallery-sort').select_option('score');page.locator('#gallery').scroll_into_view_if_needed();page.screenshot(path=str(out/'13-gallery.png'))
+ with page.expect_download() as d:page.locator('#backup').click()
+ d.value.save_as(str(root/'docs/g01/backup-test.json'));data=json.loads((root/'docs/g01/backup-test.json').read_text());assert len(data['artworks'])==2 and sum(bool(a.get('representative')) for a in data['artworks'])==1;assert any(a['work']['id']=='old-1' and a['score']==90 for a in data['artworks']);
+ if mode.startswith('HTTP'):page.reload();assert page.locator('#gallery .art').count()==2
+ page.set_viewport_size({'width':390,'height':844});page.get_by_role('button',name='작품 감상',exact=True).first.click();page.wait_for_timeout(200);page.screenshot(path=str(out/'14-mobile.png'));assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');assert not errors,errors;print('PASS celebration, 5 scores, drag rotation, 250% zoom, pan, exports, gallery, favorite, representative, filter, sort, JSON, legacy score, mobile width, zero page errors',flush=True);b.close()
+server.shutdown()

@@ -1,0 +1,41 @@
+PASS V0.8 original 94 files, none missing
+Changed original files: data/g01/asset-manifest.json, games/g01-pottery/game.js, games/g01-pottery/index.html, games/g01-pottery/modules/assets.js, games/g01-pottery/modules/ceramic3d.js, games/g01-pottery/modules/gallery.js, games/g01-pottery/modules/glazing.js, games/g01-pottery/modules/model.js, games/g01-pottery/modules/render.js, games/g01-pottery/style.css
+PASS JS syntax 12 files; relative imports 31
+PASS spout 27458 54000
+PASS handle 28383 55728
+PASS lid 28773 56368
+PASS knob 29163 57008
+PASS legacy automatic geometry, manual weighted score
+PASS serialization, invalidation, parameter changes actual mesh
+PASS 6 target profiles, local deformation, shape scores
+PASS wheel angular wrap and speed
+PASS trace coverage, uncarved fill rejected
+PASS firing, weighted scoring, grade boundary
+PASS storage round trip, isolated key
+PASS V0.3 carve/fill/clean order, no duplicate coverage, 100-point quality
+PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates
+PASS unchanged target, initial profile, stage list, exact 3D geometry and score P01
+PASS unchanged target, initial profile, stage list, exact 3D geometry and score P02
+PASS unchanged target, initial profile, stage list, exact 3D geometry and score P03
+PASS unchanged target, initial profile, stage list, exact 3D geometry and score P04
+PASS unchanged target, initial profile, stage list, exact 3D geometry and score P06
+PASS allocation: 24 IDs, 6 topics, all contract event characters allocated
+PASS 14 dispatched events, five types (wheel/shape simulated via emit; actual part APIs)
+PASS D03 RGBA 512x512 alpha bbox (46, 151, 466, 489), anchors {'x': 256, 'y': 488}, {'x': 256, 'y': 221}
+PASS asset manifest 28 references, 18 external existing project assets verified
+PASS exported artwork.png (1024, 1024) RGBA
+PASS exported certificate.png (1080, 1350) RGBA
+Chromium rerun (injected modules, mock fetch/localStorage, seeded stages):
+PASS four shaping stages, four pointer drags, next gate, transition to carving
+viewer Canvas 대체 · Error: WebGL unavailable
+PASS saved manual parts, gallery, PNG, certificate, no page errors
+
+Prior native rendering records (not rerun):
+GLES renderer: b'llvmpipe (LLVM 19.1.7, 256 bits)' version: b'OpenGL ES 3.2 Mesa 25.0.7-2'
+PASS shader VS
+PASS shader FS
+PASS P05-adjusted front 0 vertices 29163 triangles 57008
+PASS P05-bare front 0 vertices 25608 triangles 50496
+PASS P05-legacy front 0 vertices 29098 triangles 57008
+PASS P05-manual front 0 vertices 29163 triangles 57008
+

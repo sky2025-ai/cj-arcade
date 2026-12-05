@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {newWork,target,POTTERIES,shapeAt,finalQuality} from '../../games/g01-pottery/modules/model.js';
+import {buildCeramicMesh} from '../../games/g01-pottery/modules/ceramic3d.js';
+import {gridCells,mapPattern} from '../../games/g01-pottery/modules/render.js';
+import {paintStroke,glazeMetrics} from '../../games/g01-pottery/modules/glazing.js';
+import {craftInit,craftTouch} from '../../games/g01-pottery/modules/inlay.js';
+import {writeFileSync} from 'node:fs';
+assert.equal(POTTERIES.length,7);assert.equal(POTTERIES.filter(p=>p.id!=='P05').length,6);
+const w=craftInit(newWork('P07'));w.radii=target(w);let mesh=buildCeramicMesh(w);assert(mesh.vertices.every(Number.isFinite));assert(mesh.indices.every(i=>i<mesh.vertices.length/9));assert(mesh.radius>mesh.height*2);assert(!w.parts);console.log('PASS plate shallow mesh',mesh.vertices.length/9,mesh.indices.length/3,mesh.radius,mesh.height);
+const points=mapPattern(w,[{x:0,y:0,first:true},{x:.5,y:.5},{x:1,y:1}]);assert.equal(points[1].x,400);assert.equal(points[1].y,300);for(const p of points){craftTouch(w,points,p.x,p.y,'carve');craftTouch(w,points,p.x,p.y,'fill');craftTouch(w,points,p.x,p.y,'clean')};assert.equal(w.filled.length,3);assert.equal(w.cleaned.length,3);
+const cells=gridCells(w);assert(cells.length>1000);for(const p of cells)paintStroke(w,cells,p.x,p.y,new Set());assert.equal(glazeMetrics(w,cells).coverage,100);console.log('PASS top carve/fill/clean, glaze coverage',cells.length);
+const old=JSON.parse(JSON.stringify(w));assert.deepEqual(buildCeramicMesh(old).vertices,mesh.vertices);shapeAt(w,0,.81);assert.notDeepEqual(buildCeramicMesh(w).vertices,mesh.vertices);console.log('PASS serialization, actual profile changes');

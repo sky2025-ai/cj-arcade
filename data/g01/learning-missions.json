@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G01",
+  "missions": [
+    {
+      "id": "M01",
+      "title": "첫 번째 도공 수련",
+      "hanja": [
+        "上",
+        "下",
+        "中",
+        "間"
+      ],
+      "potteryId": "P01",
+      "activity": "shape",
+      "unlockAfter": null,
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M02",
+      "title": "아름다운 비색 사발",
+      "hanja": [
+        "光",
+        "彩",
+        "形",
+        "影"
+      ],
+      "potteryId": "P02",
+      "activity": "observation",
+      "unlockAfter": "M01",
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M03",
+      "title": "용과 호랑이의 청자",
+      "hanja": [
+        "龍",
+        "虎"
+      ],
+      "potteryId": "P03",
+      "activity": "pattern",
+      "unlockAfter": "M02",
+      "requiredPattern": [
+        "dragon",
+        "tiger"
+      ],
+      "minIndependent": 0
+    },
+    {
+      "id": "M04",
+      "title": "봉황과 학의 청자",
+      "hanja": [
+        "鳳",
+        "鶴"
+      ],
+      "potteryId": "P04",
+      "activity": "pattern",
+      "unlockAfter": "M03",
+      "requiredPattern": [
+        "phoenix",
+        "crane"
+      ],
+      "minIndependent": 0
+    },
+    {
+      "id": "M05",
+      "title": "문방사우 작업대",
+      "hanja": [
+        "紙",
+        "筆",
+        "墨",
+        "硯"
+      ],
+      "potteryId": null,
+      "activity": "station",
+      "unlockAfter": "M04",
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M06",
+      "title": "선비와 무사의 의뢰",
+      "hanja": [
+        "文",
+        "武"
+      ],
+      "potteryId": "P02",
+      "activity": "talent",
+      "unlockAfter": "M05",
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M07",
+      "title": "장인의 상감 청자 접시",
+      "hanja": [
+        "技",
+        "藝"
+      ],
+      "potteryId": "P07",
+      "activity": "talent",
+      "unlockAfter": "M06",
+      "requiredPattern": [
+        "dragon",
+        "tiger",
+        "phoenix",
+        "crane"
+      ],
+      "minIndependent": 0
+    },
+    {
+      "id": "M08",
+      "title": "시와 글을 담은 청자",
+      "hanja": [
+        "詩",
+        "書"
+      ],
+      "potteryId": "P04",
+      "activity": "exhibit",
+      "unlockAfter": "M07",
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M09",
+      "title": "그림으로 완성한 매병",
+      "hanja": [
+        "圖",
+        "畫"
+      ],
+      "potteryId": "P06",
+      "activity": "exhibit",
+      "unlockAfter": "M08",
+      "requiredPattern": [],
+      "minIndependent": 0
+    },
+    {
+      "id": "M10",
+      "title": "청자골 최고 명인",
+      "hanja": [
+        "上",
+        "下",
+        "中",
+        "間",
+        "光",
+        "彩",
+        "形",
+        "影",
+        "龍",
+        "虎",
+        "鳳",
+        "鶴",
+        "紙",
+        "筆",
+        "墨",
+        "硯",
+        "文",
+        "武",
+        "技",
+        "藝",
+        "詩",
+        "書",
+        "圖",
+        "畫"
+      ],
+      "potteryId": "choice",
+      "activity": "recognition",
+      "unlockAfter": "M09",
+      "requiredPattern": [],
+      "minIndependent": 20
+    }
+  ]
+}

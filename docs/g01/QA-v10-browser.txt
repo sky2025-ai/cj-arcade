@@ -1,0 +1,7 @@
+10 missions / 6 mini games; M02–M10 initially locked
+M01 starts new P01 and binds unique work ID
+MG04: wrong tool rejected; paper, inkstone, real grinding gesture, dip and drawing completed
+MG05 four representative activities
+MG06 four exhibit classifications
+mock storage reload, 390px no overflow
+No page errors. Injected modules/mock fetch/storage; not real HTTP or WebGL.

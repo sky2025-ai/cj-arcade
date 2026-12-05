@@ -1,0 +1,10 @@
+PASS plate shallow mesh 25317 49920 2.0090000000000003 0.8694999999999999
+PASS top carve/fill/clean, glaze coverage 1185
+PASS serialization, actual profile changes
+PASS 6 target profiles, local deformation, shape scores
+PASS wheel angular wrap and speed
+PASS trace coverage, uncarved fill rejected
+PASS firing, weighted scoring, grade boundary
+PASS storage round trip, isolated key
+PASS V0.3 carve/fill/clean order, no duplicate coverage, 100-point quality
+PASS 6 colors, 3 brushes, stroke deduplication, coverage/overcoat, 8/12 second model, cooling and opening gates

@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G01",
+  "basePath": "project-root",
+  "assets": [
+    {
+      "id": "L01",
+      "hanja": "紙",
+      "reading": "종이 지",
+      "name": "한지",
+      "topicId": "T118",
+      "miniGameId": "MG04",
+      "path": "assets/g01/learning/item_hanji.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        34,
+        240,
+        221
+      ]
+    },
+    {
+      "id": "L02",
+      "hanja": "筆",
+      "reading": "붓 필",
+      "name": "붓",
+      "topicId": "T118",
+      "miniGameId": "MG04",
+      "path": "assets/g01/learning/item_brush.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        33,
+        16,
+        223,
+        240
+      ]
+    },
+    {
+      "id": "L03",
+      "hanja": "墨",
+      "reading": "먹 묵",
+      "name": "먹",
+      "topicId": "T118",
+      "miniGameId": "MG04",
+      "path": "assets/g01/learning/item_inkstick.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        31,
+        16,
+        225,
+        240
+      ]
+    },
+    {
+      "id": "L04",
+      "hanja": "硯",
+      "reading": "벼루 연",
+      "name": "벼루",
+      "topicId": "T118",
+      "miniGameId": "MG04",
+      "path": "assets/g01/learning/item_inkstone.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        18,
+        240,
+        237
+      ]
+    },
+    {
+      "id": "L05",
+      "hanja": "詩",
+      "reading": "시 시",
+      "name": "시 두루마리",
+      "topicId": "T220",
+      "miniGameId": "MG06",
+      "path": "assets/g01/learning/item_poem_scroll.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        38,
+        240,
+        218
+      ]
+    },
+    {
+      "id": "L06",
+      "hanja": "書",
+      "reading": "글 서",
+      "name": "서예 두루마리",
+      "topicId": "T220",
+      "miniGameId": "MG06",
+      "path": "assets/g01/learning/item_calligraphy_scroll.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        45,
+        240,
+        211
+      ]
+    },
+    {
+      "id": "L07",
+      "hanja": "圖",
+      "reading": "그림 도",
+      "name": "청자 문양 도안",
+      "topicId": "T220",
+      "miniGameId": "MG06",
+      "path": "assets/g01/learning/item_pattern_draft.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        30,
+        240,
+        226
+      ]
+    },
+    {
+      "id": "L08",
+      "hanja": "畫",
+      "reading": "그림 화",
+      "name": "전통 그림",
+      "topicId": "T220",
+      "miniGameId": "MG06",
+      "path": "assets/g01/learning/item_painting_scroll.png",
+      "width": 256,
+      "height": 256,
+      "format": "RGBA PNG",
+      "anchor": {
+        "x": 128,
+        "y": 128
+      },
+      "maxObjectSize": {
+        "width": 224,
+        "height": 224
+      },
+      "alphaBounds": [
+        16,
+        39,
+        240,
+        216
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+Injected actual module code; mocked fetch with original JSON: 24 cards, 6 topics
+Real mouse: wrong region rejected, 上 accepted
+中/下/間 actual pointer shaping success
+Actual pattern cards: wrong rejected, four assigned animals accepted
+4 observation tasks: action required, correct answer accepted
+Hint-assisted record saved by original ID and survives new page with same mock storage
+390px viewport: no horizontal overflow
+Page errors: []

@@ -1,0 +1,4 @@
+import assert from 'node:assert/strict';
+import {POTTERIES,newWork,target} from '../../games/g01-pottery/modules/model.js';
+import {buildCeramicMesh} from '../../games/g01-pottery/modules/ceramic3d.js';
+for(const p of POTTERIES){const w=newWork(p.id);w.radii=target(w);const before=JSON.stringify(w),a=buildCeramicMesh(w);assert.equal(JSON.stringify(w),before);assert.ok(a.vertices.every(Number.isFinite));assert.ok(a.indices.every(i=>i<a.vertices.length/9));assert.equal(a.profile.filter(p=>p.m===1).length,125);for(let i=0;i<32;i++)assert.ok(Math.abs(a.profile.filter(p=>p.m===1)[124-i*4].r-w.radii[i]*({P01:130,P02:175,P03:150,P04:110,P05:145,P06:155}[p.id])/100)<1e-6);w.radii[16]*=.85;const b=buildCeramicMesh(w);assert.notDeepEqual(a.vertices,b.vertices);delete w.shapeVersion;assert.ok(buildCeramicMesh(w).vertices.every(Number.isFinite));console.log('PASS',p.id,'32 exact profile samples, actual deformation, legacy geometry, no mutation');}

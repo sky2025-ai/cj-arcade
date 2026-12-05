@@ -1,0 +1,3 @@
+PASS four shaping stages, four pointer drags, next gate, transition to carving
+viewer Canvas 대체 · Error: WebGL unavailable
+PASS saved manual parts, gallery, PNG, certificate, no page errors

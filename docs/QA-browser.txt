@@ -1,0 +1,1 @@
+PASS palette 6, mouse glaze, kiln load/wood drag, real firing/cooling/reveal, mock save, zero page errors

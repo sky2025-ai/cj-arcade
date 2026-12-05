@@ -1,0 +1,281 @@
+{
+  "technicalPassed": 9,
+  "visualReviewRequired": [
+    "A01"
+  ],
+  "visualComparison": "C01 최초 도공 복장은 사용자 선택에 따라 복원. G03 선비 복장과 차이는 의도적.",
+  "assets": [
+    {
+      "resourceId": "A01",
+      "path": "assets/g01/backgrounds/pottery_workshop_bg.webp",
+      "sourceFile": "pottery_workshop_bg.webp",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alphaExtrema": null,
+      "alphaBBox": null,
+      "objectSize": null,
+      "technicalStatus": "pass",
+      "visualStatus": "review_required",
+      "notes": "중앙 작업 바닥은 확보됨. 좌우/후면에 고정 도자기, 오른쪽 야외 가마가 남아 있음. 원본 보존; 장식 배치 시 주의.",
+      "sha256": "24163edd18159554a8d37a5701f4da29d2fd7a94f10e4ad042abd171f5a07c1a"
+    },
+    {
+      "resourceId": "A02",
+      "path": "assets/g01/backgrounds/pottery_kiln_bg.webp",
+      "sourceFile": "pottery_kiln_bg.webp",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alphaExtrema": null,
+      "alphaBBox": null,
+      "objectSize": null,
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "중앙과 전면이 비어 있음.",
+      "sha256": "1b2df89e7fe54f08693cd2d9a4d891c3d332177daef148eabf1d17cd67c3c7a0"
+    },
+    {
+      "resourceId": "A03",
+      "path": "assets/g01/backgrounds/pottery_gallery_bg.webp",
+      "sourceFile": "pottery_gallery_bg.webp",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+        1920,
+        1080
+      ],
+      "alphaExtrema": null,
+      "alphaBBox": null,
+      "objectSize": null,
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "좌우 빈 선반 및 중앙 바닥 확보.",
+      "sha256": "221d32a6043f34a452432c0bc854a284617e49ea6e0a355879a0d268829d3b72"
+    },
+    {
+      "resourceId": "B01",
+      "path": "assets/g01/tools/wheel_base.png",
+      "sourceFile": "wheel_base.png",
+      "sourceSize": [
+        768,
+        512
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        768,
+        512
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        24,
+        30,
+        744,
+        488
+      ],
+      "objectSize": [
+        720,
+        458
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "회전판 제외, 중심축 포함.",
+      "sha256": "b97957ba1fa15e69be818e49de44f5a39576bef13f9f3bbce1193afe76e9c69c"
+    },
+    {
+      "resourceId": "B02",
+      "path": "assets/g01/materials/item_clay.png",
+      "sourceFile": "a_clean_illustration_asset_on_a_transparent_backgr.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        256,
+        256
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        16,
+        34,
+        240,
+        223
+      ],
+      "objectSize": [
+        224,
+        189
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "점토 단독.",
+      "sha256": "251e647190a253bd0276939b2028722029d77f76bafcebf6b53362b270fedc55"
+    },
+    {
+      "resourceId": "C01",
+      "path": "assets/g01/characters/dasan_pottery_guide.png",
+      "sourceFile": "a_clean_high_resolution_cartoon_chibi_style_il.png",
+      "sourceSize": [
+        1220,
+        1289
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        105,
+        28,
+        407,
+        488
+      ],
+      "objectSize": [
+        302,
+        460
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "accepted_by_user",
+      "notes": "최초 도공 복장 이미지 복원; G03 선비 복장과 차이는 의도적",
+      "sha256": "acd322de2d4a03d627032c3f2cfc5349f2e53432a2bcfa278f15a40198bc71e9"
+    },
+    {
+      "resourceId": "C02",
+      "path": "assets/g01/characters/ahak_shaping.png",
+      "sourceFile": "도자기를_빚는_아학_도령.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        153,
+        28,
+        360,
+        488
+      ],
+      "objectSize": [
+        207,
+        460
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "민트 한복, 상투, 얼굴 특징 유사. 금색 문양 및 자세/비율에 차이.",
+      "sha256": "979a2d95b46b1a538aadef3cbe6911371be531923796fa0e31d2304a81d1cb2a"
+    },
+    {
+      "resourceId": "C04",
+      "path": "assets/g01/characters/cheongjeong_glazing.png",
+      "sourceFile": "청정의_전통_유약_붓_안내_자세.png",
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        123,
+        28,
+        390,
+        488
+      ],
+      "objectSize": [
+        267,
+        460
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "청록 한복, 꽃 머리 장식, 긴 머리 유사. 붓과 자세, 비율 차이.",
+      "sha256": "2fbf6335d0028eef86763d7114171fd0f98761bd2a9d81824d45ff01a02a92d6"
+    },
+    {
+      "resourceId": "C05",
+      "path": "assets/g01/characters/dasan_inspect.png",
+      "sourceFile": "dasan_inspect.png",
+      "sourceSize": [
+        512,
+        512
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+        512,
+        512
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "alphaBBox": [
+        112,
+        28,
+        401,
+        488
+      ],
+      "objectSize": [
+        289,
+        460
+      ],
+      "technicalStatus": "pass",
+      "visualStatus": "ready",
+      "notes": "검은 갓, 수염, 청록 한복 유사. 갓 장식/복장 문양 및 비율 차이.",
+      "sha256": "2b26124facd2dc361df8f5e2ea9fe05a77c9d10cc2513ddb452fde487aec799a"
+    }
+  ],
+  "reusedReferencesVerified": 15,
+  "limitations": [
+    "게임 브라우저 배치 및 실제 포인터 좌표 검수 미실시",
+    "A01 고정 오브젝트 유지",
+    "캐릭터 외형은 육안 비교이며 픽셀 동일성 아님"
+  ],
+  "referenceCount": 27,
+  "g03References": 18
+}

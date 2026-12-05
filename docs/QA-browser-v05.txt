@@ -1,0 +1,2 @@
+Blob modules + mock localStorage
+PASS celebration, 5 scores, drag rotation, 250% zoom, pan, exports, gallery, favorite, representative, filter, sort, JSON, legacy score, mobile width, zero page errors

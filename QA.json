@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "assigned": 164,
+  "assignedTopics": 41,
+  "unassigned": 0,
+  "duplicateIds": 0,
+  "duplicateCharacters": 0,
+  "duplicateTopics": 0,
+  "missing": 0,
+  "g03Match": true,
+  "g06ExclusiveCount": 28,
+  "g06ReviewCount": 164,
+  "sourceQuestions": 328,
+  "sourceReviewStatus": {
+    "검토대기": 164
+  },
+  "runtimeIntegrationTested": false,
+  "existingFilesModified": false,
+  "sourceComparison": "배포용 원본 JSON의 ID, 글자, 훈음, 단원, 문제 참조 및 G03 미션 대조",
+  "gameCounts": {
+    "G01": 24,
+    "G02": 28,
+    "G03": 24,
+    "G04": 32,
+    "G05": 28,
+    "G06": 28
+  }
+}

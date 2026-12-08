@@ -1,0 +1,1 @@
+Final allocation ZIP g02.json copied byte-for-byte. 28/28 IDs, topic IDs, characters, meanings, readings, display names match XLSX master DB. Review status: 검토대기. No PDF re-review.

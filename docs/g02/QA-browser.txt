@@ -1,0 +1,5 @@
+PASS actual Chromium injected HTML/CSS/ES modules, keyboard, hint, pause/resume, challenge start
+PASS actual round end / next round
+Stored record: {'schemaVersion': 1, 'bestRawScore': 500, 'bestArcadeScore': 164, 'bestChain': 2, 'topics': {'T101': {'completed': False, 'playCount': 1, 'bestScore': 100}}, 'hanja': {'H002': {'matches': 1, 'assistedMatches': 0, 'unassistedMatches': 1}, 'H004': {'matches': 1, 'assistedMatches': 0, 'unassistedMatches': 1}, 'H003': {'matches': 2, 'assistedMatches': 0, 'unassistedMatches': 2}, 'H001': {'matches': 1, 'assistedMatches': 0, 'unassistedMatches': 1}}, 'challenge': {'bestScore': 0, 'playCount': 0, 'completed': False}}
+Shared record: {'version': 1, 'settings': {'level': 'beginner', 'sound': True}, 'games': {'G02': {'bestScore': 100, 'playCount': 1, 'completed': False, 'badge': False, 'lastSessionId': '1796732748932-0.8953370064664975'}}}
+PASS mobile touch emulation, no horizontal overflow

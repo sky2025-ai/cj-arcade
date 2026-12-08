@@ -1,0 +1,1 @@
+PASS Chromium source injection: challenge 28 rows, 26 distinct visible block labels across 12 drop attempts, normal unit 4 rows; page errors 0. Mock fetch/storage, not HTTP deployment. No complete 28-match run or physical mobile device test.

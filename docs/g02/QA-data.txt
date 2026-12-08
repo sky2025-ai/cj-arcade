@@ -1,0 +1,3 @@
+PASS: 28/28 ID, topic, hanja, meaning, reading, displayName, vocabulary vs master DB; final allocation ZIP byte identical.
+SHA256 c12b7e7ddeae5ef5b62fcee5f8ef9eb0b7aba831a4255c00961dff960613dbac
+Review status retained; original PDF not rechecked.

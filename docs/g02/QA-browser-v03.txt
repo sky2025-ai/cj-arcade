@@ -1,0 +1,7 @@
+['js/', 'js/data-loader.js', 'js/scoring.js', 'js/storage.js', 'module-test.html', 'test-modules.mjs', 'README.txt']
+PASS actual HTML/CSS/module/JSON/image loading via source injection/data URLs and mock storage; audio context enabled/muted, controls, 28-character mode
+PASS actual removal particle effect
+PASS controlled visual wave fixtures 1–5, particle counts 6–30
+PASS real settle on controlled goal-completion fixture, clear animation and result
+PASS actual result screen and stars; localStorage record True
+PASS mobile touch emulation, no horizontal overflow, no JS page errors

@@ -1,0 +1,5 @@
+PASS 7000 pieces: exact 1:1 bags, allowed IDs, no self-match
+PASS wall, floor, occupied collision, landing, wall kick
+PASS horizontal, diagonal rejected, wrong/same-type rejected, no duplicate
+PASS vertical pair, gravity, 2-chain 300 points
+PASS duplicate meaning labels

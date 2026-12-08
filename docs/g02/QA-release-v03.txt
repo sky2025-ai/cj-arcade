@@ -1,0 +1,6 @@
+Original V0.2.1 files: 30; missing: 0.
+Modified: games/g02-blocks/game.js, games/g02-blocks/index.html, games/g02-blocks/style.css
+All other original files byte-identical, including engine.js, learning.js, g02.json and tests.
+G01/G03/G06/common files not packaged.
+Background ZIP not available; used two original PNGs directly.
+G03 characters copied byte-identically into assets/g02/characters from g03_assets_integrated.zip.

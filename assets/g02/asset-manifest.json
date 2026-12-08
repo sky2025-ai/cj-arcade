@@ -1,0 +1,74 @@
+[
+  {
+    "path": "assets/g02/backgrounds/g02_home_bg.webp",
+    "source": "달빛_아래_조선_서원_정원.png",
+    "originalSize": [
+      1672,
+      941
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 480946,
+    "quality": 92
+  },
+  {
+    "path": "assets/g02/backgrounds/g02_play_bg.webp",
+    "source": "달빛_어린_한옥_수련관.png",
+    "originalSize": [
+      1672,
+      941
+    ],
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 357518,
+    "quality": 94
+  },
+  {
+    "path": "assets/g02/characters/dasan_guide.png",
+    "source": "g03_assets_integrated.zip:assets/g03/characters/dasan_guide.png",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "bytes": 171357,
+    "sha256": "3b40af65b68429e918550c9db773b978b8706a1496ff438d5dd70b5f31e2de7f"
+  },
+  {
+    "path": "assets/g02/characters/ahak_correct.png",
+    "source": "g03_assets_integrated.zip:assets/g03/characters/ahak_correct.png",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "bytes": 184149,
+    "sha256": "d51ff8adf3ae761e52739fc99a8bb3dd21b69b25a340081f2b925165b7a066e0"
+  },
+  {
+    "path": "assets/g02/characters/cheongjeong_clear.png",
+    "source": "g03_assets_integrated.zip:assets/g03/characters/cheongjeong_clear.png",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "bytes": 238410,
+    "sha256": "8a7fd60c1bca1d6c31f5b1c4eab295e560f3312bd55800754db98f93be39fb5c"
+  },
+  {
+    "path": "assets/g02/characters/cheongjeong_encourage.png",
+    "source": "g03_assets_integrated.zip:assets/g03/characters/cheongjeong_encourage.png",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA",
+    "bytes": 221983,
+    "sha256": "6de8f04eccc65d59a96a15ca29c60d0051baf11c1e5654b07e5bed4f92d555a2"
+  }
+]

@@ -1,0 +1,12 @@
+PASS 2800 mixed pieces; 100 full 56-block bags; first four pieces mixed across topics in 100/100 bags
+PASS occupied-board adaptive ordering retains all 56 tokens
+PASS 28 distinct matches required; score cap
+PASS 7000 pieces: exact 1:1 bags, allowed IDs, no self-match
+PASS wall, floor, occupied collision, landing, wall kick
+PASS horizontal, diagonal rejected, wrong/same-type rejected, no duplicate
+PASS vertical pair, gravity, 2-chain 300 points
+PASS duplicate meaning labels
+PASS adaptive bag 7000 pieces, full coverage and balance
+PASS reachable placement / hint
+PASS unit goals, score cap, seven round coverage, 28 distinct challenge goal
+PASS save/reload, hint records, damaged storage fallback

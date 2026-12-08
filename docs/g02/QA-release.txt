@@ -1,0 +1,1 @@
+PASS original engine.js, g02.json, original engine.test.mjs byte-identical. G02 paths only; no shared JS or other games included. Original common modules inspected from arcade_common_js.zip; temporarily used for injected browser test, not distributed.

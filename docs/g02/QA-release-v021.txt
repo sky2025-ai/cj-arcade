@@ -1,0 +1,3 @@
+Changed: docs/g02/README.md, games/g02-blocks/game.js, games/g02-blocks/index.html, games/g02-blocks/style.css
+Added: docs/g02/QA-browser-v021.txt, docs/g02/QA-mixed-v021.txt, docs/g02/challenge-v021.png, games/g02-blocks/tests/mixed.test.mjs
+Original engine.js, learning.js, g02.json and original tests unchanged. No other games or shared modules in package.

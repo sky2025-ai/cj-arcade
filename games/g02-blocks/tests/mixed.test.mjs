@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {empty,match} from '../modules/engine.js';
+import {adaptiveBag,goalMet,arcadeScore} from '../modules/learning.js';
+const d=JSON.parse(fs.readFileSync(new URL('../../../data/hanja-allocation/g02.json',import.meta.url)));const ids=d.hanja.map(h=>h.id);let seed=2026;const rng=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/2**32);const draw=adaptiveBag(ids,rng);let varied=0;for(let j=0;j<100;j++){let seen=new Set(),topics=new Set();for(let k=0;k<28;k++){let p=draw(empty());assert(!match(...p));for(let b of p){assert(ids.includes(b.id));seen.add(b.id+b.type);if(k<4)topics.add(d.hanja.find(h=>h.id===b.id).topicId)}}assert.equal(seen.size,56);if(topics.size>1)varied++}assert(varied>95);console.log(`PASS 2800 mixed pieces; 100 full 56-block bags; first four pieces mixed across topics in ${varied}/100 bags`);
+const b=empty();b[9][0]={id:ids[0],type:'hanja'};const adaptive=adaptiveBag(ids,rng);let seen=new Set();for(let i=0;i<28;i++){let p=adaptive(b);assert(!match(...p));for(let x of p)seen.add(x.id+x.type)}assert.equal(seen.size,56);console.log('PASS occupied-board adaptive ordering retains all 56 tokens');
+assert(!goalMet(ids,Object.fromEntries(ids.slice(0,27).map(id=>[id,1])),1));assert(goalMet(ids,Object.fromEntries(ids.map(id=>[id,1])),1));assert.equal(arcadeScore(ids,Object.fromEntries(ids.map(id=>[id,1])),1,400),1000);console.log('PASS 28 distinct matches required; score cap');

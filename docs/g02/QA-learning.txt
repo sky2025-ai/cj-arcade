@@ -1,0 +1,4 @@
+PASS adaptive bag 7000 pieces, full coverage and balance
+PASS reachable placement / hint
+PASS unit goals, score cap, seven round coverage, 28 distinct challenge goal
+PASS save/reload, hint records, damaged storage fallback

@@ -1,0 +1,7 @@
+S01 PASS 32/32, 1000, steps 786, health 2
+S02 PASS 32/32, 1000, steps 912, health 2
+S03 PASS 32/32, 1000, steps 900, health 1
+S04 PASS 32/32, 1000, steps 990, health 2
+S05 PASS 32/32, 1000, steps 996, health 1
+S06 PASS 32/32, 1000, steps 1122, health 1
+S07 PASS 32/32, 1000, steps 1152, health 2

@@ -1,0 +1,9 @@
+S01 PASS 32/32, 1000, steps 786, health 2
+S02 PASS 32/32, 1000, steps 894, health 3
+S03 PASS 32/32, 1000, steps 924, health 3
+S04 PASS 32/32, 1000, steps 1062, health 3
+S05 PASS 32/32, 1000, steps 1008, health 2
+S06 PASS 32/32, 1000, steps 1062, health 3
+S07 PASS 32/32, 1000, steps 1116, health 3
+engine 15/15; progress PASS; audio PASS; bgm PASS; common PASS (original arcade storage/scoring temporarily used for tests and excluded from package); game.js syntax PASS.
+Jump counts S01-S07: 9, 10, 12, 19, 18, 20, 20. Remaining health: 2,3,3,3,2,3,3.

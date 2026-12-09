@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "gameId": "G05",
+  "assets": [
+    {
+      "id": "A01",
+      "stageId": "S01",
+      "title": "별빛 하늘길",
+      "hanja": "日月星辰",
+      "path": "assets/g05/backgrounds/bg_sky.webp",
+      "source": "별빛_하늘길_달과_해의_운무산천.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 473500,
+      "quality": 95,
+      "sha256": "93fd3534a50ebae8acd3e5a0aa506d9c2777c44ed5e3a367aa240ea372ede7a4",
+      "sourceSha256": "2938b7cb8da7605d3263670f6ba02b9dcc92a87ac6d5119b206b27df6c7afad5"
+    },
+    {
+      "id": "A02",
+      "stageId": "S02",
+      "title": "바람과 구름의 숲",
+      "hanja": "風雲雨露",
+      "path": "assets/g05/backgrounds/bg_weather.webp",
+      "source": "a_vibrant_detailed_16_9_fantasy_landscape_illustr.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 491016,
+      "quality": 88,
+      "sha256": "b214d516dec11e9348c4dede44ca2add0fc24fa77027d09e4d02ea0369c276eb",
+      "sourceSha256": "dfe5673bdb4f87f8f83874eb0cdc66c3a296849bf02ab953fe00bc8bc9e26af6"
+    },
+    {
+      "id": "A03",
+      "stageId": "S03",
+      "title": "산과 바다의 탐험",
+      "hanja": "山川海陸",
+      "path": "assets/g05/backgrounds/bg_landscape.webp",
+      "source": "a_vibrant_detailed_2d_illustrated_landscape_backg.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 479030,
+      "quality": 88,
+      "sha256": "bf6958d46b8914754ccc9f2711a1b836752c26873c54d94129e1bbb5e4fd41f9",
+      "sourceSha256": "1e61ee7fd2eb7b93e22cacd4b7653632d49b2cf8b17ec3fc65db35a2a82b9ddf"
+    },
+    {
+      "id": "A04",
+      "stageId": "S04",
+      "title": "사계절 정원",
+      "hanja": "春夏秋冬",
+      "path": "assets/g05/backgrounds/bg_seasons.webp",
+      "source": "a_wide_colorful_four_seasons_fantasy_landscape_pa.png",
+      "sourceSize": [
+        1671,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 481898,
+      "quality": 83,
+      "sha256": "1eb1427ddf76fb1e64da83ba8a9cc8e47b6762e3800d38db363b38a109a473bb",
+      "sourceSha256": "92809848bf4bc6e9936f76867cbbc533039e471a2ac7417d9d3829dea423bcf4"
+    },
+    {
+      "id": "A05",
+      "stageId": "S05",
+      "title": "하루의 시간 여행",
+      "hanja": "晝夜朝夕",
+      "path": "assets/g05/backgrounds/bg_daynight.webp",
+      "source": "a_wide_cinematic_highly_detailed_cartoon_illustr.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 495536,
+      "quality": 88,
+      "sha256": "ec5ae402ce642dc5a26505f13bd086e98c9dbf9ce33179177a6e4b5f2217b01b",
+      "sourceSha256": "27db5e0d9186072ee5c0d2ae056d74281020d40895e4da571c019d4f9e015a18"
+    },
+    {
+      "id": "A06",
+      "stageId": "S06",
+      "title": "네 방향의 탐험길",
+      "hanja": "東西南北",
+      "path": "assets/g05/backgrounds/bg_compass.webp",
+      "source": "a_highly_detailed_colorful_2d_digital_illustratio.png",
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 497566,
+      "quality": 88,
+      "sha256": "2355f8e0158143c70a9156d4ffd764ab5504c0bf43f532c804b9c6c7e6045d91",
+      "sourceSha256": "b72265ceef97d62931c4f6dabe82bfd8e5f1955504bc5109e54aef285a4bf99f"
+    },
+    {
+      "id": "A07",
+      "stageId": "S07",
+      "title": "위치와 방향의 미로",
+      "hanja": "前後左右",
+      "path": "assets/g05/backgrounds/bg_direction.webp",
+      "source": "a_vibrant_detailed_korean_style_fantasy_landscape.png",
+      "sourceSize": [
+        1671,
+        941
+      ],
+      "size": [
+        1920,
+        1080
+      ],
+      "format": "WEBP",
+      "mode": "RGB",
+      "bytes": 482338,
+      "quality": 85,
+      "sha256": "9ed95e8d65fad3fe0dfa58d6970cc3d0f122119cb4c44f346801c243ffd24e70",
+      "sourceSha256": "05a5c472950b1ef586d748d8f1fcee1e251c4400313617683e825eccbc601944"
+    }
+  ]
+}
